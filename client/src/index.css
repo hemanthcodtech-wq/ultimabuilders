@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #12372A;
+  --color-emerald: #09251B;
+  --color-gold: #C5A46D;
+  --color-ivory: #FAF8F2;
+  --color-sand: #E8E0D2;
+  --color-charcoal: #252A28;
+  --color-sage: #A7B5A5;
+  --color-stone: #F0EEE8;
+  --color-border-subtle: #DDD8CE;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-nav: "Manrope", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-ui: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    font-family: var(--font-sans);
+    background-color: #FAF8F2;
+    color: #252A28;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.hero-heading {
+  font-size: clamp(2.75rem, 6vw, 6.875rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+}
+
+.section-heading {
+  font-size: clamp(2.25rem, 4.2vw, 4.25rem);
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+}
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(197, 164, 109, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 164, 109, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(197, 164, 109, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 164, 109, 0.09) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
