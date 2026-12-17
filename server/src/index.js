@@ -17,10 +17,14 @@ dotenv.config();
 const app = express();
 const server = http.createServer(app);
 const PORT = process.env.PORT || 5000;
-const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
+const ALLOWED_ORIGINS = [
+  'http://localhost:5173',
+  'https://ultimabuilders.vercel.app',
+  process.env.CLIENT_URL,
+].filter(Boolean);
 
 export const io = new Server(server, {
-  cors: { origin: CLIENT_URL, credentials: true },
+  cors: { origin: ALLOWED_ORIGINS, credentials: true },
 });
 
 io.on('connection', (socket) => {
@@ -44,7 +48,7 @@ app.use((req, res, next) => {
 app.use(helmet());
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+    origin: ALLOWED_ORIGINS,
     credentials: true,
   })
 );
