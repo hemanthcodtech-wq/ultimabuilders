@@ -20,6 +20,8 @@ const PORT = process.env.PORT || 5000;
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',
   'https://ultimabuilders.vercel.app',
+  'https://www.ultimabuilders.in',
+  'https://ultimabuilders.in',
   process.env.CLIENT_URL,
 ].filter(Boolean);
 

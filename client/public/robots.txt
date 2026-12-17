@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /franchise/dashboard
+Disallow: /builder/dashboard
+
+Sitemap: https://www.ultimabuilders.in/sitemap.xml
