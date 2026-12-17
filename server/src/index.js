@@ -62,6 +62,10 @@ const limiter = rateLimit({
 });
 app.use('/api', limiter);
 
+app.get('/', (_req, res) => {
+  res.json({ status: 'ok', service: 'ULTIMA BUILDERS API' });
+});
+
 app.use('/api', apiRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/admin', adminRoutes);
