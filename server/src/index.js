@@ -69,6 +69,10 @@ app.use((err, _req, res, _next) => {
   res.status(500).json({ error: 'Internal server error' });
 });
 
-server.listen(PORT, () => {
-  console.log(`ULTIMA BUILDERS server running on port ${PORT}`);
-});
+if (!process.env.VERCEL) {
+  server.listen(PORT, () => {
+    console.log(`ULTIMA BUILDERS server running on port ${PORT}`);
+  });
+}
+
+export default app;
