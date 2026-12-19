@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-forest: #12372A;
-  --color-emerald: #09251B;
-  --color-gold: #C5A46D;
-  --color-ivory: #FAF8F2;
+  --color-forest: #111133;
+  --color-emerald: #050522;
+  --color-gold: #C9A66B;
+  --color-ivory: #F7F7F9;
   --color-sand: #E8E0D2;
   --color-charcoal: #252A28;
   --color-sage: #A7B5A5;
@@ -21,7 +21,7 @@
   html {
     scroll-behavior: auto;
     font-family: var(--font-sans);
-    background-color: #FAF8F2;
+    background-color: #F7F7F9;
     color: #252A28;
   }
 
@@ -44,15 +44,15 @@
 
 .blueprint-grid {
   background-image:
-    linear-gradient(to right, rgba(197, 164, 109, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(197, 164, 109, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(201, 166, 107, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 166, 107, 0.08) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 
 .blueprint-grid-dark {
   background-image:
-    linear-gradient(to right, rgba(197, 164, 109, 0.09) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(197, 164, 109, 0.09) 1px, transparent 1px);
+    linear-gradient(to right, rgba(201, 166, 107, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 166, 107, 0.09) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 

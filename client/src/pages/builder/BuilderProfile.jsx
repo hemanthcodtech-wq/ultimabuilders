@@ -21,7 +21,7 @@ export default function BuilderProfile() {
   return (
     <div className="max-w-4xl space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">My Profile</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">My Profile</h1>
         <p className="text-xs text-[#64748B] mt-1">Builder registration, operating areas, and security deposit status.</p>
       </div>
 
@@ -36,8 +36,8 @@ export default function BuilderProfile() {
         <div><span className="text-[#64748B] block">Account Status</span><strong>{profile?.account_status || '-'}</strong></div>
       </div>
 
-      <div className="bg-[#12372A] text-[#FAF8F2] p-6 border border-[#C5A46D]/40 text-xs space-y-1">
-        <p className="uppercase tracking-wider text-[#C5A46D] font-semibold">Security Deposit (Read-Only)</p>
+      <div className="bg-[#111133] text-[#F7F7F9] p-6 border border-[#C9A66B]/40 text-xs space-y-1">
+        <p className="uppercase tracking-wider text-[#C9A66B] font-semibold">Security Deposit (Read-Only)</p>
         <p className="text-base font-bold">₹1,00,000 Refundable Security Deposit — {profile?.deposit_status || 'Verified'}</p>
         <p className="text-[#E8E0D2]/80">Subject to company terms and completion of contractual obligations.</p>
       </div>

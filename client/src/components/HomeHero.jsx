@@ -17,7 +17,7 @@ export default function HomeHero() {
   const slide = HERO_SLIDES[index];
 
   return (
-    <section className="relative h-[100svh] min-h-[680px] w-full overflow-hidden bg-[#09251B] text-[#FAF8F2]">
+    <section className="relative h-[100svh] min-h-[680px] w-full overflow-hidden bg-[#050522] text-[#F7F7F9]">
       <AnimatePresence mode="wait">
         <motion.div
           key={slide.id}
@@ -35,8 +35,8 @@ export default function HomeHero() {
               className="w-full h-full object-cover"
             />
           </picture>
-          <div className="absolute inset-0 bg-gradient-to-r from-[#09251B]/75 via-[#09251B]/40 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#09251B]/60 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#050522]/75 via-[#050522]/40 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050522]/60 via-transparent to-transparent" />
         </motion.div>
       </AnimatePresence>
 
@@ -51,10 +51,10 @@ export default function HomeHero() {
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             className="max-w-3xl"
           >
-            <p className="font-nav text-xs md:text-sm uppercase tracking-[0.28em] text-[#C5A46D] mb-5">
+            <p className="font-nav text-xs md:text-sm uppercase tracking-[0.28em] text-[#C9A66B] mb-5">
               {slide.label}
             </p>
-            <h1 className="hero-heading font-editorial font-medium text-[#FAF8F2] mb-6">
+            <h1 className="hero-heading font-editorial font-medium text-[#F7F7F9] mb-6">
               <span className="block">{slide.headingLine1}</span>
               <span className="block italic text-[#E8E0D2]">{slide.headingLine2}</span>
             </h1>
@@ -65,14 +65,14 @@ export default function HomeHero() {
             <div className="flex flex-wrap items-center gap-4">
               <Link
                 to={slide.primaryCta.to}
-                className="inline-flex items-center gap-2.5 px-7 py-4 bg-[#C5A46D] text-[#09251B] font-nav text-xs md:text-sm font-semibold uppercase tracking-wider hover:bg-[#b5935c] transition-colors"
+                className="inline-flex items-center gap-2.5 px-7 py-4 bg-[#C9A66B] text-[#050522] font-nav text-xs md:text-sm font-semibold uppercase tracking-wider hover:bg-[#b5935c] transition-colors"
               >
                 <span>{slide.primaryCta.label}</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 to={slide.secondaryCta.to}
-                className="inline-flex items-center gap-2.5 px-7 py-4 border border-[#FAF8F2]/40 text-[#FAF8F2] font-nav text-xs md:text-sm font-medium uppercase tracking-wider hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors"
+                className="inline-flex items-center gap-2.5 px-7 py-4 border border-[#F7F7F9]/40 text-[#F7F7F9] font-nav text-xs md:text-sm font-medium uppercase tracking-wider hover:border-[#C9A66B] hover:text-[#C9A66B] transition-colors"
               >
                 <span>{slide.secondaryCta.label}</span>
               </Link>
@@ -91,7 +91,7 @@ export default function HomeHero() {
               onClick={() => setIndex(i)}
               aria-label={`Go to slide ${i + 1}`}
               className={`h-1 transition-all duration-500 ${
-                i === index ? 'w-12 bg-[#C5A46D]' : 'w-5 bg-white/30 hover:bg-white/60'
+                i === index ? 'w-12 bg-[#C9A66B]' : 'w-5 bg-white/30 hover:bg-white/60'
               }`}
             />
           ))}
@@ -102,7 +102,7 @@ export default function HomeHero() {
             type="button"
             onClick={() => setIndex((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)}
             aria-label="Previous slide"
-            className="p-2.5 border border-white/25 hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors"
+            className="p-2.5 border border-white/25 hover:border-[#C9A66B] hover:text-[#C9A66B] transition-colors"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
@@ -110,7 +110,7 @@ export default function HomeHero() {
             type="button"
             onClick={() => setIndex((prev) => (prev + 1) % HERO_SLIDES.length)}
             aria-label="Next slide"
-            className="p-2.5 border border-white/25 hover:border-[#C5A46D] hover:text-[#C5A46D] transition-colors"
+            className="p-2.5 border border-white/25 hover:border-[#C9A66B] hover:text-[#C9A66B] transition-colors"
           >
             <ChevronRight className="w-4 h-4" />
           </button>

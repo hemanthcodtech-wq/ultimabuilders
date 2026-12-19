@@ -22,7 +22,7 @@ export default function FaqsPage() {
         description="Find answers regarding construction services, franchise opportunities, and builder partnerships."
       />
 
-      <section className="py-20 bg-[#FAF8F2]">
+      <section className="py-20 bg-[#F7F7F9]">
         <div className="max-w-4xl mx-auto px-6">
           <div className="flex flex-wrap gap-2 mb-10">
             {[
@@ -39,7 +39,7 @@ export default function FaqsPage() {
                 }}
                 className={`px-5 py-2.5 font-nav text-xs uppercase tracking-wider border ${
                   tab === t.id
-                    ? 'bg-[#12372A] text-[#FAF8F2] border-[#12372A]'
+                    ? 'bg-[#111133] text-[#F7F7F9] border-[#111133]'
                     : 'bg-white text-[#252A28] border-[#DDD8CE]'
                 }`}
               >
@@ -56,9 +56,9 @@ export default function FaqsPage() {
                   onClick={() => setOpenIdx(openIdx === i ? -1 : i)}
                   className="w-full p-5 text-left flex items-center justify-between gap-4"
                 >
-                  <span className="font-editorial text-xl text-[#12372A]">{item.q}</span>
+                  <span className="font-editorial text-xl text-[#111133]">{item.q}</span>
                   <ChevronDown
-                    className={`w-5 h-5 text-[#C5A46D] shrink-0 transition-transform ${
+                    className={`w-5 h-5 text-[#C9A66B] shrink-0 transition-transform ${
                       openIdx === i ? 'rotate-180' : ''
                     }`}
                   />

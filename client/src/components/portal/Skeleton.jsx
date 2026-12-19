@@ -42,7 +42,7 @@ export function TableSkeleton() {
       </div>
       <div className="space-y-2.5">
         {Array.from({ length: 6 }).map((_, i) => (
-          <div key={i} className="h-10 w-full bg-[#FAF8F2] border border-[#E5E7EB]/60 rounded" />
+          <div key={i} className="h-10 w-full bg-[#F7F7F9] border border-[#E5E7EB]/60 rounded" />
         ))}
       </div>
     </div>

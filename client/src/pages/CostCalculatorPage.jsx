@@ -30,12 +30,12 @@ export default function CostCalculatorPage() {
         description="Configure your project parameters below. Approved per-square-foot rates are applied once configured by ULTIMA BUILDERS."
       />
 
-      <section className="py-20 bg-[#FAF8F2]">
+      <section className="py-20 bg-[#F7F7F9]">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 bg-white border border-[#DDD8CE] p-6 md:p-8 space-y-5 font-ui">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-2">
                   Construction Location
                 </label>
                 <input
@@ -43,17 +43,17 @@ export default function CostCalculatorPage() {
                   value={location}
                   onChange={(e) => setLocation(e.target.value)}
                   placeholder="City / District"
-                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-2">
                   Property Type
                 </label>
                 <select
                   value={propertyType}
                   onChange={(e) => setPropertyType(e.target.value)}
-                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 >
                   <option>Independent House</option>
                   <option>Luxury Villa</option>
@@ -62,7 +62,7 @@ export default function CostCalculatorPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-2">
                   Plot Area (Sq. Ft.)
                 </label>
                 <input
@@ -70,11 +70,11 @@ export default function CostCalculatorPage() {
                   value={plotArea}
                   onChange={(e) => setPlotArea(e.target.value)}
                   placeholder="e.g. 2400"
-                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-2">
                   Total Built-Up Area (Sq. Ft.)
                 </label>
                 <input
@@ -82,17 +82,17 @@ export default function CostCalculatorPage() {
                   value={builtUpArea}
                   onChange={(e) => setBuiltUpArea(e.target.value)}
                   placeholder="e.g. 2000"
-                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-2">
                   Number of Floors
                 </label>
                 <select
                   value={floors}
                   onChange={(e) => setFloors(e.target.value)}
-                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 >
                   <option>Ground Floor</option>
                   <option>G + 1</option>
@@ -101,13 +101,13 @@ export default function CostCalculatorPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-2">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-2">
                   Construction Package
                 </label>
                 <select
                   value={selectedPkg}
                   onChange={(e) => setSelectedPkg(e.target.value)}
-                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-4 py-3 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 >
                   {PACKAGES.map((p) => (
                     <option key={p.id} value={p.id}>
@@ -119,9 +119,9 @@ export default function CostCalculatorPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-[#09251B] text-[#FAF8F2] p-6 md:p-8 border border-[#C5A46D]/40 flex flex-col justify-between">
+          <div className="lg:col-span-5 bg-[#050522] text-[#F7F7F9] p-6 md:p-8 border border-[#C9A66B]/40 flex flex-col justify-between">
             <div className="space-y-4">
-              <p className="font-nav text-xs uppercase tracking-[0.2em] text-[#C5A46D]">
+              <p className="font-nav text-xs uppercase tracking-[0.2em] text-[#C9A66B]">
                 Indicative Summary
               </p>
               <div className="space-y-3 text-sm border-b border-white/15 pb-5">
@@ -135,7 +135,7 @@ export default function CostCalculatorPage() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#E8E0D2]/75">Approved Rate / Sq. Ft.</span>
-                  <span className="font-semibold text-[#C5A46D]">
+                  <span className="font-semibold text-[#C9A66B]">
                     {hasApprovedRate ? `₹${pkg.ratePerSqFt.toLocaleString('en-IN')}` : 'Pending Approved Rate'}
                   </span>
                 </div>
@@ -145,7 +145,7 @@ export default function CostCalculatorPage() {
                 <p className="text-xs uppercase tracking-wider text-[#E8E0D2]/70">
                   Estimated Construction Cost
                 </p>
-                <p className="font-editorial text-4xl text-[#C5A46D] mt-1">
+                <p className="font-editorial text-4xl text-[#C9A66B] mt-1">
                   {estimatedCost !== null
                     ? `₹${estimatedCost.toLocaleString('en-IN')}`
                     : 'Request Custom Quote'}
@@ -153,7 +153,7 @@ export default function CostCalculatorPage() {
               </div>
 
               <div className="flex items-start gap-2.5 p-3.5 bg-white/5 border border-white/10 text-xs text-[#E8E0D2]/80 leading-relaxed">
-                <Info className="w-4 h-4 text-[#C5A46D] shrink-0 mt-0.5" />
+                <Info className="w-4 h-4 text-[#C9A66B] shrink-0 mt-0.5" />
                 <span>
                   Estimates are indicative and subject to site conditions, final specifications,
                   applicable taxes, and approved quotations.
@@ -163,7 +163,7 @@ export default function CostCalculatorPage() {
 
             <Link
               to="/get-quote"
-              className="mt-6 block text-center py-3.5 bg-[#C5A46D] text-[#09251B] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c]"
+              className="mt-6 block text-center py-3.5 bg-[#C9A66B] text-[#050522] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c]"
             >
               Request Detailed Quotation
             </Link>

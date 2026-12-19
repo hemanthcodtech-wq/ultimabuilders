@@ -48,10 +48,10 @@ export default function FranchiseAddCustomerPage() {
 
   if (refId) {
     return (
-      <div className="max-w-xl bg-white border border-[#C5A46D] p-8 text-center space-y-3">
-        <CheckCircle2 className="w-10 h-10 text-[#12372A] mx-auto" />
-        <p className="text-xs uppercase tracking-widest text-[#C5A46D]">Lead Reference: {refId}</p>
-        <h2 className="font-nav text-xl font-bold text-[#12372A]">Customer Lead Registered</h2>
+      <div className="max-w-xl bg-white border border-[#C9A66B] p-8 text-center space-y-3">
+        <CheckCircle2 className="w-10 h-10 text-[#111133] mx-auto" />
+        <p className="text-xs uppercase tracking-widest text-[#C9A66B]">Lead Reference: {refId}</p>
+        <h2 className="font-nav text-xl font-bold text-[#111133]">Customer Lead Registered</h2>
         <p className="text-xs text-[#64748B]">
           Submitted as Franchise-Generated (7% proposed commission, subject to Admin verification).
         </p>
@@ -62,7 +62,7 @@ export default function FranchiseAddCustomerPage() {
   return (
     <div className="max-w-3xl space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">Add New Customer</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">Add New Customer</h1>
         <p className="text-xs text-[#64748B] mt-1">
           Register an independently generated customer lead (subject to Admin verification).
         </p>
@@ -70,16 +70,16 @@ export default function FranchiseAddCustomerPage() {
 
       <form onSubmit={handleSubmit} className="bg-white border border-[#E5E7EB] p-6 space-y-4 text-sm">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input required placeholder="Customer Full Name *" value={form.full_name} onChange={(e) => update('full_name', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
-          <input required type="tel" inputMode="numeric" maxLength={10} pattern="\d{10}" title="Please enter a valid 10-digit mobile number" placeholder="Mobile Number (10 digits) *" value={form.mobile} onChange={(e) => update('mobile', e.target.value.replace(/\D/g, '').slice(0, 10))} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
-          <input required type="email" placeholder="Email Address *" value={form.email} onChange={(e) => update('email', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
-          <input required placeholder="Construction Location *" value={form.location} onChange={(e) => update('location', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
-          <input placeholder="Plot Area (Sq. Ft.)" value={form.plot_area} onChange={(e) => update('plot_area', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
-          <input placeholder="Built-Up Area (Sq. Ft.)" value={form.built_up_area} onChange={(e) => update('built_up_area', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
+          <input required placeholder="Customer Full Name *" value={form.full_name} onChange={(e) => update('full_name', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
+          <input required type="tel" inputMode="numeric" maxLength={10} pattern="\d{10}" title="Please enter a valid 10-digit mobile number" placeholder="Mobile Number (10 digits) *" value={form.mobile} onChange={(e) => update('mobile', e.target.value.replace(/\D/g, '').slice(0, 10))} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
+          <input required type="email" placeholder="Email Address *" value={form.email} onChange={(e) => update('email', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
+          <input required placeholder="Construction Location *" value={form.location} onChange={(e) => update('location', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
+          <input placeholder="Plot Area (Sq. Ft.)" value={form.plot_area} onChange={(e) => update('plot_area', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
+          <input placeholder="Built-Up Area (Sq. Ft.)" value={form.built_up_area} onChange={(e) => update('built_up_area', e.target.value)} className="px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
         </div>
-        <textarea rows={3} placeholder="Additional Requirements" value={form.notes} onChange={(e) => update('notes', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
+        <textarea rows={3} placeholder="Additional Requirements" value={form.notes} onChange={(e) => update('notes', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
         {error && <p className="text-xs text-[#DC2626]">{error}</p>}
-        <button type="submit" disabled={loading} className="px-6 py-3 bg-[#12372A] text-[#FAF8F2] text-xs font-semibold uppercase tracking-wider">
+        <button type="submit" disabled={loading} className="px-6 py-3 bg-[#111133] text-[#F7F7F9] text-xs font-semibold uppercase tracking-wider">
           {loading ? 'Submitting...' : 'Submit Customer Lead'}
         </button>
       </form>

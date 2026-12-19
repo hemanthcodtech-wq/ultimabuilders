@@ -57,15 +57,15 @@ export default function ClaimsRequestPage() {
         description="Submit a 10-Year Structural Warranty or ₹20,000 Monthly Delay Compensation claim with supporting photographs."
       />
 
-      <section className="py-20 bg-[#FAF8F2]">
+      <section className="py-20 bg-[#F7F7F9]">
         <div className="max-w-3xl mx-auto px-6">
           {claimCode ? (
-            <div className="p-10 bg-white border border-[#C5A46D] text-center space-y-3">
-              <CheckCircle2 className="w-12 h-12 text-[#12372A] mx-auto" />
-              <p className="font-nav text-xs uppercase tracking-widest text-[#C5A46D]">
+            <div className="p-10 bg-white border border-[#C9A66B] text-center space-y-3">
+              <CheckCircle2 className="w-12 h-12 text-[#111133] mx-auto" />
+              <p className="font-nav text-xs uppercase tracking-widest text-[#C9A66B]">
                 Claim Reference: {claimCode}
               </p>
-              <h2 className="font-editorial text-3xl text-[#12372A]">Claim Request Submitted</h2>
+              <h2 className="font-editorial text-3xl text-[#111133]">Claim Request Submitted</h2>
               <p className="text-sm text-[#252A28]/80">
                 Our team will review your supporting photographs and contact you shortly.
               </p>
@@ -73,13 +73,13 @@ export default function ClaimsRequestPage() {
           ) : (
             <form onSubmit={handleSubmit} className="bg-white border border-[#DDD8CE] p-6 md:p-10 space-y-5 font-ui text-sm">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                   Claim Type *
                 </label>
                 <select
                   value={form.claim_type}
                   onChange={(e) => update('claim_type', e.target.value)}
-                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2]"
+                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9]"
                 >
                   <option>10-Year Structural Warranty</option>
                   <option>₹20,000 Monthly Delay Compensation</option>
@@ -88,13 +88,13 @@ export default function ClaimsRequestPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                     Customer Name *
                   </label>
-                  <input required value={form.customer_name} onChange={(e) => update('customer_name', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2]" />
+                  <input required value={form.customer_name} onChange={(e) => update('customer_name', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9]" />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                     Mobile Number *
                   </label>
                   <input
@@ -106,38 +106,38 @@ export default function ClaimsRequestPage() {
                     title="Please enter a valid 10-digit mobile number"
                     value={form.mobile}
                     onChange={(e) => update('mobile', e.target.value.replace(/\D/g, '').slice(0, 10))}
-                    className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2]"
+                    className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9]"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                     Email Address
                   </label>
-                  <input type="email" value={form.email} onChange={(e) => update('email', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2]" />
+                  <input type="email" value={form.email} onChange={(e) => update('email', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9]" />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                     Project Code (e.g. PRJ-101)
                   </label>
-                  <input value={form.project_code} onChange={(e) => update('project_code', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2]" />
+                  <input value={form.project_code} onChange={(e) => update('project_code', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9]" />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                   Issue / Delay Description *
                 </label>
-                <textarea required rows={4} value={form.description} onChange={(e) => update('description', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2]" />
+                <textarea required rows={4} value={form.description} onChange={(e) => update('description', e.target.value)} className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9]" />
               </div>
 
               <div className="space-y-3">
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A]">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133]">
                   Supporting Site Images * (Minimum 3, Maximum 5 images)
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {[0, 1, 2, 3, 4].map((idx) => (
-                    <div key={idx} className="p-3 border border-[#DDD8CE] bg-[#FAF8F2]">
-                      <label className="block text-[11px] font-semibold uppercase text-[#12372A] mb-1">
+                    <div key={idx} className="p-3 border border-[#DDD8CE] bg-[#F7F7F9]">
+                      <label className="block text-[11px] font-semibold uppercase text-[#111133] mb-1">
                         Image {idx + 1} {idx < 3 ? '*' : '(Optional)'}
                       </label>
                       <input
@@ -160,7 +160,7 @@ export default function ClaimsRequestPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="px-8 py-3.5 bg-[#12372A] text-[#FAF8F2] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#09251B] disabled:opacity-50"
+                className="px-8 py-3.5 bg-[#111133] text-[#F7F7F9] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#050522] disabled:opacity-50"
               >
                 {loading ? 'Submitting Claim...' : 'Submit Claims Request'}
               </button>

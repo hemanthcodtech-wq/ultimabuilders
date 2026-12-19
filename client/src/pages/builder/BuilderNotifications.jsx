@@ -26,7 +26,7 @@ export default function BuilderNotifications() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">Notifications</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">Notifications</h1>
         <p className="text-xs text-[#64748B] mt-1">Project opportunities, quotation updates, and company announcements.</p>
       </div>
       {loading ? <TableSkeleton /> : <DataTable title="Notifications" columns={columns} data={rows} />}

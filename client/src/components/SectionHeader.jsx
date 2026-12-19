@@ -9,18 +9,18 @@ export default function SectionHeader({
   return (
     <div className={align === 'center' ? 'text-center max-w-3xl mx-auto' : 'max-w-3xl'}>
       {label && (
-        <p className="font-nav text-xs uppercase tracking-[0.26em] text-[#C5A46D] mb-3">
+        <p className="font-nav text-xs uppercase tracking-[0.26em] text-[#C9A66B] mb-3">
           {label}
         </p>
       )}
       <h2
         className={`section-heading font-editorial font-medium ${
-          dark ? 'text-[#FAF8F2]' : 'text-[#12372A]'
+          dark ? 'text-[#F7F7F9]' : 'text-[#111133]'
         }`}
       >
         {title}
         {italicTitle && (
-          <span className={`block italic ${dark ? 'text-[#E8E0D2]' : 'text-[#12372A]/85'}`}>
+          <span className={`block italic ${dark ? 'text-[#E8E0D2]' : 'text-[#111133]/85'}`}>
             {italicTitle}
           </span>
         )}

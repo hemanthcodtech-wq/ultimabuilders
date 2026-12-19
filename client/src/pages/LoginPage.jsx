@@ -41,7 +41,7 @@ export default function LoginPage() {
         description="Secure access for ULTIMA BUILDERS Administrators and Franchise Partners."
       />
 
-      <section className="py-20 bg-[#FAF8F2]">
+      <section className="py-20 bg-[#F7F7F9]">
         <div className="max-w-md mx-auto px-6">
           <div className="bg-white border border-[#DDD8CE] p-6 md:p-8 space-y-6 font-ui shadow-sm">
             <div className="grid grid-cols-2 gap-2">
@@ -50,11 +50,11 @@ export default function LoginPage() {
                 onClick={() => setRole('admin')}
                 className={`flex items-center justify-center gap-2 py-2.5 text-xs font-nav uppercase tracking-wider border ${
                   role === 'admin'
-                    ? 'bg-[#12372A] text-[#FAF8F2] border-[#12372A]'
-                    : 'bg-[#FAF8F2] text-[#252A28] border-[#DDD8CE]'
+                    ? 'bg-[#111133] text-[#F7F7F9] border-[#111133]'
+                    : 'bg-[#F7F7F9] text-[#252A28] border-[#DDD8CE]'
                 }`}
               >
-                <Shield className="w-3.5 h-3.5 text-[#C5A46D]" />
+                <Shield className="w-3.5 h-3.5 text-[#C9A66B]" />
                 <span>Admin</span>
               </button>
               <button
@@ -62,18 +62,18 @@ export default function LoginPage() {
                 onClick={() => setRole('franchise')}
                 className={`flex items-center justify-center gap-2 py-2.5 text-xs font-nav uppercase tracking-wider border ${
                   role === 'franchise'
-                    ? 'bg-[#12372A] text-[#FAF8F2] border-[#12372A]'
-                    : 'bg-[#FAF8F2] text-[#252A28] border-[#DDD8CE]'
+                    ? 'bg-[#111133] text-[#F7F7F9] border-[#111133]'
+                    : 'bg-[#F7F7F9] text-[#252A28] border-[#DDD8CE]'
                 }`}
               >
-                <Building2 className="w-3.5 h-3.5 text-[#C5A46D]" />
+                <Building2 className="w-3.5 h-3.5 text-[#C9A66B]" />
                 <span>Franchise</span>
               </button>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                   Email Address
                 </label>
                 <input
@@ -82,12 +82,12 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={role === 'admin' ? 'admin@ultimabuilders.com' : 'partner@ultimabuilders.com'}
-                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                   Password
                 </label>
                 <input
@@ -96,7 +96,7 @@ export default function LoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm focus:outline-none focus:border-[#C5A46D]"
+                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm focus:outline-none focus:border-[#C9A66B]"
                 />
               </div>
 
@@ -107,7 +107,7 @@ export default function LoginPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#C5A46D] text-[#09251B] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c] disabled:opacity-60"
+                className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#C9A66B] text-[#050522] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c] disabled:opacity-60"
               >
                 <Lock className="w-3.5 h-3.5" />
                 <span>{loading ? 'Signing In...' : `Sign In as ${role === 'admin' ? 'Admin' : 'Franchise Partner'}`}</span>

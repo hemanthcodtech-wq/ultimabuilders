@@ -51,7 +51,7 @@ export default function Layout({ children }) {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F2] text-[#252A28] pb-12 md:pb-0">
+    <div className="min-h-screen flex flex-col bg-[#F7F7F9] text-[#252A28] pb-12 md:pb-0">
       <Header />
       <main className="flex-1">{children}</main>
       <Footer />

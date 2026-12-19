@@ -26,7 +26,7 @@ export default function BuilderDashboard() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="font-nav text-2xl font-bold text-[#12372A]">
+          <h1 className="font-nav text-2xl font-bold text-[#111133]">
             Welcome Back, {b.builder_name || 'Builder'}!
           </h1>
           <p className="text-xs text-[#64748B] mt-1">
@@ -35,28 +35,28 @@ export default function BuilderDashboard() {
         </div>
         <Link
           to="/builder/available-projects"
-          className="px-4 py-2.5 bg-[#C5A46D] text-[#09251B] text-xs font-semibold uppercase tracking-wider"
+          className="px-4 py-2.5 bg-[#C9A66B] text-[#050522] text-xs font-semibold uppercase tracking-wider"
         >
           Browse Available Projects
         </Link>
       </div>
 
       {/* Builder Overview */}
-      <div className="p-6 bg-[#12372A] text-[#FAF8F2] border border-[#C5A46D]/40 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="p-6 bg-[#111133] text-[#F7F7F9] border border-[#C9A66B]/40 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Builder ID</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Builder ID</p>
           <p className="font-semibold mt-1">{b.builder_code || '-'}</p>
         </div>
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Company Name</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Company Name</p>
           <p className="font-semibold mt-1">{b.company_name || '-'}</p>
         </div>
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Approved Operating Area</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Approved Operating Area</p>
           <p className="font-semibold mt-1">{b.operating_area || b.city || '-'}</p>
         </div>
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Registration Status</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Registration Status</p>
           <p className="font-semibold mt-1">{b.account_status || 'Active'}</p>
         </div>
       </div>
@@ -73,7 +73,7 @@ export default function BuilderDashboard() {
         ].map((c) => (
           <div key={c.label} className="p-5 bg-white border border-[#E5E7EB]">
             <p className="text-[11px] uppercase tracking-wider text-[#64748B] font-semibold">{c.label}</p>
-            <p className="font-nav text-2xl font-bold text-[#12372A] mt-2">{c.value}</p>
+            <p className="font-nav text-2xl font-bold text-[#111133] mt-2">{c.value}</p>
           </div>
         ))}
       </div>
@@ -81,8 +81,8 @@ export default function BuilderDashboard() {
       {/* Latest Available Projects */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <h2 className="font-nav text-base font-bold text-[#12372A]">Latest Available Projects</h2>
-          <Link to="/builder/available-projects" className="text-xs text-[#C5A46D] font-semibold hover:underline">
+          <h2 className="font-nav text-base font-bold text-[#111133]">Latest Available Projects</h2>
+          <Link to="/builder/available-projects" className="text-xs text-[#C9A66B] font-semibold hover:underline">
             View All →
           </Link>
         </div>
@@ -96,15 +96,15 @@ export default function BuilderDashboard() {
                   className="w-full h-40 object-cover"
                 />
                 <div className="p-4 space-y-1.5">
-                  <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">{p.project_code} • {p.property_type}</p>
-                  <h3 className="font-nav font-semibold text-[#12372A]">{p.project_name}</h3>
+                  <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">{p.project_code} • {p.property_type}</p>
+                  <h3 className="font-nav font-semibold text-[#111133]">{p.project_name}</h3>
                   <p className="text-xs text-[#64748B]">{p.location} • {p.built_up_area || '-'}</p>
                 </div>
               </div>
               <div className="px-4 pb-4">
                 <Link
                   to={`/builder/available-projects/${p.id}`}
-                  className="block text-center py-2 bg-[#12372A] text-[#FAF8F2] text-xs font-semibold"
+                  className="block text-center py-2 bg-[#111133] text-[#F7F7F9] text-xs font-semibold"
                 >
                   View Project
                 </Link>

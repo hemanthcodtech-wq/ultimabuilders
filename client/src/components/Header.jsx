@@ -38,37 +38,37 @@ export default function Header() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isTransparent
-          ? 'bg-gradient-to-b from-[#09251B]/80 to-transparent text-[#FAF8F2]'
-          : 'bg-[#09251B]/95 backdrop-blur-md text-[#FAF8F2] border-b border-[#C5A46D]/30 shadow-lg'
+          ? 'bg-gradient-to-b from-[#050522]/80 to-transparent text-[#F7F7F9]'
+          : 'bg-[#050522]/95 backdrop-blur-md text-[#F7F7F9] border-b border-[#C9A66B]/30 shadow-lg'
       }`}
     >
       {/* Top Utility Bar */}
       <div className="hidden lg:block border-b border-white/15 text-xs font-nav text-[#E8E0D2]">
         <div className="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
           <div className="flex items-center gap-6">
-            <a href={`tel:${COMPANY.phone}`} className="flex items-center gap-1.5 hover:text-[#C5A46D] transition-colors">
-              <Phone className="w-3.5 h-3.5 text-[#C5A46D]" />
+            <a href={`tel:${COMPANY.phone}`} className="flex items-center gap-1.5 hover:text-[#C9A66B] transition-colors">
+              <Phone className="w-3.5 h-3.5 text-[#C9A66B]" />
               <span>{COMPANY.phone}</span>
             </a>
-            <a href={`mailto:${COMPANY.email}`} className="flex items-center gap-1.5 hover:text-[#C5A46D] transition-colors">
-              <Mail className="w-3.5 h-3.5 text-[#C5A46D]" />
+            <a href={`mailto:${COMPANY.email}`} className="flex items-center gap-1.5 hover:text-[#C9A66B] transition-colors">
+              <Mail className="w-3.5 h-3.5 text-[#C9A66B]" />
               <span>{COMPANY.email}</span>
             </a>
             <span className="flex items-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-[#C5A46D]" />
+              <MapPin className="w-3.5 h-3.5 text-[#C9A66B]" />
               <span>{COMPANY.locations}</span>
             </span>
           </div>
           <div className="flex items-center gap-5 uppercase tracking-wider text-[11px] font-medium">
-            <Link to="/franchise/apply" className="hover:text-[#C5A46D] transition-colors">
+            <Link to="/franchise/apply" className="hover:text-[#C9A66B] transition-colors">
               Franchise Enquiry
             </Link>
             <span className="opacity-30">|</span>
-            <Link to="/builder/register" className="hover:text-[#C5A46D] transition-colors">
+            <Link to="/builder/register" className="hover:text-[#C9A66B] transition-colors">
               Builder Registration
             </Link>
             <span className="opacity-30">|</span>
-            <Link to="/login" className="text-[#C5A46D] hover:underline">
+            <Link to="/login" className="text-[#C9A66B] hover:underline">
               Portal Login
             </Link>
           </div>
@@ -98,7 +98,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setMegaOpen((v) => !v)}
-              className="flex items-center gap-1 py-2 hover:text-[#C5A46D] transition-colors"
+              className="flex items-center gap-1 py-2 hover:text-[#C9A66B] transition-colors"
             >
               <span>Construction</span>
               <ChevronDown className={`w-3.5 h-3.5 transition-transform ${megaOpen ? 'rotate-180' : ''}`} />
@@ -111,7 +111,7 @@ export default function Header() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 8 }}
                   transition={{ duration: 0.2 }}
-                  className="absolute left-1/2 -translate-x-1/2 top-full w-[540px] bg-[#FAF8F2] text-[#12372A] border border-[#DDD8CE] shadow-xl p-6 grid grid-cols-2 gap-4"
+                  className="absolute left-1/2 -translate-x-1/2 top-full w-[540px] bg-[#F7F7F9] text-[#111133] border border-[#DDD8CE] shadow-xl p-6 grid grid-cols-2 gap-4"
                 >
                   {CONSTRUCTION_MENU.map((item) => (
                     <Link
@@ -120,10 +120,10 @@ export default function Header() {
                       className="group p-3 hover:bg-[#F0EEE8] transition-colors border border-transparent hover:border-[#DDD8CE]"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="font-nav font-semibold text-sm group-hover:text-[#C5A46D] transition-colors">
+                        <span className="font-nav font-semibold text-sm group-hover:text-[#C9A66B] transition-colors">
                           {item.label}
                         </span>
-                        <ArrowRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-[#C5A46D]" />
+                        <ArrowRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-[#C9A66B]" />
                       </div>
                       <p className="text-xs text-[#252A28]/70 mt-1">{item.desc}</p>
                     </Link>
@@ -143,7 +143,7 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <Link
             to="/get-quote"
-            className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-[#C5A46D] text-[#09251B] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c] transition-colors"
+            className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-[#C9A66B] text-[#050522] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c] transition-colors"
           >
             Start Your Construction
           </Link>
@@ -166,7 +166,7 @@ export default function Header() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-50 bg-[#09251B] text-[#FAF8F2] flex flex-col justify-between p-6 overflow-y-auto"
+            className="fixed inset-0 z-50 bg-[#050522] text-[#F7F7F9] flex flex-col justify-between p-6 overflow-y-auto"
           >
             <div className="flex items-center justify-between">
               <img
@@ -175,7 +175,7 @@ export default function Header() {
                 className="h-14 w-auto object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.4)]"
               />
               <button type="button" onClick={() => setMobileOpen(false)} aria-label="Close menu" className="p-2">
-                <X className="w-7 h-7 text-[#C5A46D]" />
+                <X className="w-7 h-7 text-[#C9A66B]" />
               </button>
             </div>
 
@@ -195,7 +195,7 @@ export default function Header() {
                 <Link
                   key={item.to}
                   to={item.to}
-                  className="hover:text-[#C5A46D] transition-colors border-b border-white/10 pb-2"
+                  className="hover:text-[#C9A66B] transition-colors border-b border-white/10 pb-2"
                 >
                   {item.label}
                 </Link>
@@ -205,7 +205,7 @@ export default function Header() {
             <div className="space-y-3">
               <Link
                 to="/get-quote"
-                className="block w-full text-center py-3.5 bg-[#C5A46D] text-[#09251B] font-nav text-sm font-semibold uppercase tracking-wider"
+                className="block w-full text-center py-3.5 bg-[#C9A66B] text-[#050522] font-nav text-sm font-semibold uppercase tracking-wider"
               >
                 Start Your Construction
               </Link>
@@ -225,10 +225,10 @@ function NavLinkItem({ to, label }) {
   const { pathname } = useLocation();
   const active = pathname === to;
   return (
-    <Link to={to} className="relative py-2 group hover:text-[#C5A46D] transition-colors">
+    <Link to={to} className="relative py-2 group hover:text-[#C9A66B] transition-colors">
       <span>{label}</span>
       <span
-        className={`absolute left-0 bottom-0 h-[1.5px] bg-[#C5A46D] transition-all duration-300 ${
+        className={`absolute left-0 bottom-0 h-[1.5px] bg-[#C9A66B] transition-all duration-300 ${
           active ? 'w-full' : 'w-0 group-hover:w-full'
         }`}
       />

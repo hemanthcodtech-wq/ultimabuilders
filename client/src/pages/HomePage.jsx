@@ -75,24 +75,24 @@ export default function HomePage() {
       <TrustStrip />
 
       {/* 1. ABOUT ULTIMA BUILDERS */}
-      <section className="py-24 md:py-32 bg-[#FAF8F2] blueprint-grid">
+      <section className="py-24 md:py-32 bg-[#F7F7F9] blueprint-grid">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 relative">
-            <div className="relative z-10 border border-[#C5A46D]/40 p-3 bg-[#FAF8F2]">
+            <div className="relative z-10 border border-[#C9A66B]/40 p-3 bg-[#F7F7F9]">
               <img
                 src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
                 alt="Modern contemporary residence built with natural materials"
                 className="w-full h-[420px] md:h-[520px] object-cover"
               />
             </div>
-            <div className="hidden sm:block absolute -bottom-8 -right-6 w-56 h-44 border border-[#C5A46D] p-2 bg-[#FAF8F2] shadow-lg z-20">
+            <div className="hidden sm:block absolute -bottom-8 -right-6 w-56 h-44 border border-[#C9A66B] p-2 bg-[#F7F7F9] shadow-lg z-20">
               <img
                 src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80"
                 alt="Architectural planning and construction coordination"
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="mt-6 lg:mt-0 lg:absolute lg:-top-10 lg:-left-6 font-editorial text-7xl md:text-8xl font-semibold text-[#C5A46D]/25 select-none">
+            <div className="mt-6 lg:mt-0 lg:absolute lg:-top-10 lg:-left-6 font-editorial text-7xl md:text-8xl font-semibold text-[#C9A66B]/25 select-none">
               25 Years
             </div>
           </div>
@@ -116,10 +116,10 @@ export default function HomePage() {
             <div className="pt-2">
               <Link
                 to="/about"
-                className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#12372A] text-[#FAF8F2] font-nav text-xs uppercase tracking-wider hover:bg-[#09251B] transition-colors"
+                className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#111133] text-[#F7F7F9] font-nav text-xs uppercase tracking-wider hover:bg-[#050522] transition-colors"
               >
                 <span>Discover Our Story</span>
-                <ArrowRight className="w-4 h-4 text-[#C5A46D]" />
+                <ArrowRight className="w-4 h-4 text-[#C9A66B]" />
               </Link>
             </div>
           </div>
@@ -127,7 +127,7 @@ export default function HomePage() {
       </section>
 
       {/* 2. WHY CHOOSE US (Dark Emerald Cinematic Section) */}
-      <section className="py-24 md:py-32 bg-[#09251B] text-[#FAF8F2] blueprint-grid-dark">
+      <section className="py-24 md:py-32 bg-[#050522] text-[#F7F7F9] blueprint-grid-dark">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16">
             <SectionHeader
@@ -138,7 +138,7 @@ export default function HomePage() {
             />
             <Link
               to="/why-choose-us"
-              className="inline-flex items-center gap-2 text-xs font-nav uppercase tracking-wider text-[#C5A46D] hover:underline"
+              className="inline-flex items-center gap-2 text-xs font-nav uppercase tracking-wider text-[#C9A66B] hover:underline"
             >
               <span>Explore All Commitments</span>
               <ArrowRight className="w-4 h-4" />
@@ -147,36 +147,36 @@ export default function HomePage() {
 
           {/* 3 Prominent Commitments */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-            <div className="p-8 border border-[#C5A46D]/40 bg-[#12372A]/60">
-              <ShieldCheck className="w-7 h-7 text-[#C5A46D] mb-5" strokeWidth={1.5} />
-              <h3 className="font-editorial text-3xl text-[#FAF8F2] mb-3">10-Year Structural Warranty</h3>
+            <div className="p-8 border border-[#C9A66B]/40 bg-[#111133]/60">
+              <ShieldCheck className="w-7 h-7 text-[#C9A66B] mb-5" strokeWidth={1.5} />
+              <h3 className="font-editorial text-3xl text-[#F7F7F9] mb-3">10-Year Structural Warranty</h3>
               <p className="text-sm text-[#E8E0D2]/80 leading-relaxed mb-4">
                 Long-term structural assurance in accordance with the company&apos;s approved warranty terms.
               </p>
-              <Link to="/warranty-policy" className="text-xs font-nav uppercase tracking-wider text-[#C5A46D] hover:underline">
+              <Link to="/warranty-policy" className="text-xs font-nav uppercase tracking-wider text-[#C9A66B] hover:underline">
                 View Warranty Terms →
               </Link>
             </div>
 
-            <div className="p-8 border border-[#C5A46D]/40 bg-[#12372A]/60">
-              <IndianRupee className="w-7 h-7 text-[#C5A46D] mb-5" strokeWidth={1.5} />
-              <h3 className="font-editorial text-3xl text-[#FAF8F2] mb-3">₹20,000 Monthly Rent Compensation</h3>
+            <div className="p-8 border border-[#C9A66B]/40 bg-[#111133]/60">
+              <IndianRupee className="w-7 h-7 text-[#C9A66B] mb-5" strokeWidth={1.5} />
+              <h3 className="font-editorial text-3xl text-[#F7F7F9] mb-3">₹20,000 Monthly Rent Compensation</h3>
               <p className="text-sm text-[#E8E0D2]/80 leading-relaxed mb-4">
                 Eligible customers may receive ₹20,000 monthly rent compensation in the event of qualifying
                 construction delays, subject to approved contractual conditions.
               </p>
-              <Link to="/delay-compensation-policy" className="text-xs font-nav uppercase tracking-wider text-[#C5A46D] hover:underline">
+              <Link to="/delay-compensation-policy" className="text-xs font-nav uppercase tracking-wider text-[#C9A66B] hover:underline">
                 View Compensation Policy →
               </Link>
             </div>
 
-            <div className="p-8 border border-[#C5A46D]/40 bg-[#12372A]/60">
-              <Clock className="w-7 h-7 text-[#C5A46D] mb-5" strokeWidth={1.5} />
-              <h3 className="font-editorial text-3xl text-[#FAF8F2] mb-3">Guaranteed On-Time Delivery</h3>
+            <div className="p-8 border border-[#C9A66B]/40 bg-[#111133]/60">
+              <Clock className="w-7 h-7 text-[#C9A66B] mb-5" strokeWidth={1.5} />
+              <h3 className="font-editorial text-3xl text-[#F7F7F9] mb-3">Guaranteed On-Time Delivery</h3>
               <p className="text-sm text-[#E8E0D2]/80 leading-relaxed mb-4">
                 A structured commitment to completing projects within agreed contractual timelines.
               </p>
-              <Link to="/terms-and-conditions" className="text-xs font-nav uppercase tracking-wider text-[#C5A46D] hover:underline">
+              <Link to="/terms-and-conditions" className="text-xs font-nav uppercase tracking-wider text-[#C9A66B] hover:underline">
                 Terms Apply →
               </Link>
             </div>
@@ -192,8 +192,8 @@ export default function HomePage() {
               { title: 'Friendly Staff & Professional Support', desc: 'Professional communication and coordination throughout the construction journey.' },
               { title: 'Quick Response & Customer Service', desc: 'A customer-focused approach to enquiries and project-related assistance.' },
             ].map((item) => (
-              <div key={item.title} className="p-6 border border-white/10 hover:border-[#C5A46D]/40 transition-colors">
-                <h4 className="font-editorial text-xl text-[#FAF8F2] mb-2">{item.title}</h4>
+              <div key={item.title} className="p-6 border border-white/10 hover:border-[#C9A66B]/40 transition-colors">
+                <h4 className="font-editorial text-xl text-[#F7F7F9] mb-2">{item.title}</h4>
                 <p className="text-sm text-[#E8E0D2]/75 leading-relaxed">{item.desc}</p>
               </div>
             ))}
@@ -202,7 +202,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. CONSTRUCTION SERVICES */}
-      <section className="py-24 md:py-32 bg-[#FAF8F2]">
+      <section className="py-24 md:py-32 bg-[#F7F7F9]">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
             <SectionHeader
@@ -212,7 +212,7 @@ export default function HomePage() {
             />
             <Link
               to="/services"
-              className="inline-flex items-center gap-2 text-xs font-nav uppercase tracking-wider text-[#12372A] font-semibold hover:text-[#C5A46D]"
+              className="inline-flex items-center gap-2 text-xs font-nav uppercase tracking-wider text-[#111133] font-semibold hover:text-[#C9A66B]"
             >
               <span>View All Services</span>
               <ArrowRight className="w-4 h-4" />
@@ -235,20 +235,20 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="p-6">
-                  <span className="font-nav text-xs tracking-[0.2em] text-[#C5A46D]">{service.number}</span>
-                  <h3 className="font-editorial text-2xl text-[#12372A] mt-1 mb-2">{service.title}</h3>
+                  <span className="font-nav text-xs tracking-[0.2em] text-[#C9A66B]">{service.number}</span>
+                  <h3 className="font-editorial text-2xl text-[#111133] mt-1 mb-2">{service.title}</h3>
                   <p className="text-sm text-[#252A28]/75 leading-relaxed mb-5">{service.shortDesc}</p>
                   <div className="flex items-center justify-between pt-3 border-t border-[#DDD8CE]">
                     <Link
                       to={`/services/${service.slug}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-nav font-semibold uppercase tracking-wider text-[#12372A] hover:text-[#C5A46D]"
+                      className="inline-flex items-center gap-1.5 text-xs font-nav font-semibold uppercase tracking-wider text-[#111133] hover:text-[#C9A66B]"
                     >
                       <span>Explore Service</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                     <Link
                       to="/get-quote"
-                      className="text-xs font-nav uppercase tracking-wider text-[#C5A46D] hover:underline"
+                      className="text-xs font-nav uppercase tracking-wider text-[#C9A66B] hover:underline"
                     >
                       Get a Quote
                     </Link>
@@ -272,10 +272,10 @@ export default function HomePage() {
             />
             <Link
               to="/elevations"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-[#12372A] text-[#FAF8F2] font-nav text-xs uppercase tracking-wider hover:bg-[#09251B]"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-[#111133] text-[#F7F7F9] font-nav text-xs uppercase tracking-wider hover:bg-[#050522]"
             >
               <span>Explore Elevation Catalogue</span>
-              <ArrowRight className="w-4 h-4 text-[#C5A46D]" />
+              <ArrowRight className="w-4 h-4 text-[#C9A66B]" />
             </Link>
           </div>
 
@@ -284,7 +284,7 @@ export default function HomePage() {
               <Link
                 key={item.slug}
                 to={`/elevations/${item.slug}`}
-                className="group bg-[#FAF8F2] border border-[#DDD8CE] overflow-hidden"
+                className="group bg-[#F7F7F9] border border-[#DDD8CE] overflow-hidden"
               >
                 <div className="aspect-[4/5] overflow-hidden relative">
                   <img
@@ -292,13 +292,13 @@ export default function HomePage() {
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <span className="absolute top-3 left-3 px-2.5 py-1 bg-[#09251B]/85 text-[#C5A46D] font-nav text-[10px] uppercase tracking-wider">
+                  <span className="absolute top-3 left-3 px-2.5 py-1 bg-[#050522]/85 text-[#C9A66B] font-nav text-[10px] uppercase tracking-wider">
                     Concept Design
                   </span>
                 </div>
                 <div className="p-5">
-                  <p className="font-nav text-[11px] uppercase tracking-wider text-[#C5A46D]">{item.category}</p>
-                  <h3 className="font-editorial text-2xl text-[#12372A] mt-1">{item.title}</h3>
+                  <p className="font-nav text-[11px] uppercase tracking-wider text-[#C9A66B]">{item.category}</p>
+                  <h3 className="font-editorial text-2xl text-[#111133] mt-1">{item.title}</h3>
                   <p className="text-xs text-[#252A28]/70 mt-1">
                     {item.floors} • {item.plotDimensions}
                   </p>
@@ -310,7 +310,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. OUR CONSTRUCTION PROCESS */}
-      <section className="py-24 md:py-32 bg-[#FAF8F2]">
+      <section className="py-24 md:py-32 bg-[#F7F7F9]">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeader
             label="FROM CONCEPT TO COMPLETION"
@@ -322,8 +322,8 @@ export default function HomePage() {
           <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 gsap-process-grid">
             {PROCESS_STEPS.map((s) => (
               <div key={s.step} className="p-6 border border-[#DDD8CE] bg-white relative gsap-process-card">
-                <span className="font-editorial text-4xl text-[#C5A46D]/60 block mb-3">{s.step}</span>
-                <h3 className="font-editorial text-xl text-[#12372A] mb-2">{s.title}</h3>
+                <span className="font-editorial text-4xl text-[#C9A66B]/60 block mb-3">{s.step}</span>
+                <h3 className="font-editorial text-xl text-[#111133] mb-2">{s.title}</h3>
                 <p className="text-sm text-[#252A28]/75 leading-relaxed">{s.desc}</p>
               </div>
             ))}
@@ -332,16 +332,16 @@ export default function HomePage() {
       </section>
 
       {/* 6. FULL-WIDTH BRAND STATEMENT */}
-      <section className="relative py-28 md:py-36 bg-[#09251B] text-[#FAF8F2] overflow-hidden gsap-parallax-section">
+      <section className="relative py-28 md:py-36 bg-[#050522] text-[#F7F7F9] overflow-hidden gsap-parallax-section">
         <img
           src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80"
           alt="Luxury architectural residence"
           className="absolute inset-0 w-full h-[120%] -top-[10%] object-cover opacity-25 gsap-parallax-img"
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-          <h2 className="section-heading font-editorial font-medium text-[#FAF8F2] mb-6">
+          <h2 className="section-heading font-editorial font-medium text-[#F7F7F9] mb-6">
             A Home Is More Than Four Walls.
-            <span className="block italic text-[#C5A46D]">It&apos;s Where Your Future Begins.</span>
+            <span className="block italic text-[#C9A66B]">It&apos;s Where Your Future Begins.</span>
           </h2>
           <p className="text-base md:text-lg text-[#E8E0D2]/90 max-w-2xl mx-auto leading-relaxed mb-8">
             Every detail matters. From the foundation to the finishing touches, our commitment is to
@@ -349,7 +349,7 @@ export default function HomePage() {
           </p>
           <Link
             to="/get-quote"
-            className="inline-flex items-center gap-2.5 px-8 py-4 bg-[#C5A46D] text-[#09251B] font-nav text-xs uppercase tracking-wider font-semibold hover:bg-[#b5935c] transition-colors"
+            className="inline-flex items-center gap-2.5 px-8 py-4 bg-[#C9A66B] text-[#050522] font-nav text-xs uppercase tracking-wider font-semibold hover:bg-[#b5935c] transition-colors"
           >
             <span>Let&apos;s Build Your Dream Home</span>
             <ArrowRight className="w-4 h-4" />
@@ -358,7 +358,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. FRANCHISE OPPORTUNITY HOMEPAGE SECTION */}
-      <section className="py-24 md:py-32 bg-[#FAF8F2]">
+      <section className="py-24 md:py-32 bg-[#F7F7F9]">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <SectionHeader
@@ -377,7 +377,7 @@ export default function HomePage() {
                 'Builder allocation support',
               ].map((item) => (
                 <div key={item} className="flex items-start gap-2.5 text-sm text-[#252A28]">
-                  <CheckCircle2 className="w-4 h-4 text-[#C5A46D] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-[#C9A66B] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </div>
               ))}
@@ -385,20 +385,20 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-4 pt-3">
               <Link
                 to="/franchise"
-                className="px-6 py-3.5 bg-[#12372A] text-[#FAF8F2] font-nav text-xs uppercase tracking-wider hover:bg-[#09251B]"
+                className="px-6 py-3.5 bg-[#111133] text-[#F7F7F9] font-nav text-xs uppercase tracking-wider hover:bg-[#050522]"
               >
                 Explore Franchise Opportunity
               </Link>
               <Link
                 to="/franchise/apply"
-                className="px-6 py-3.5 border border-[#12372A] text-[#12372A] font-nav text-xs uppercase tracking-wider hover:bg-[#12372A] hover:text-[#FAF8F2] transition-colors"
+                className="px-6 py-3.5 border border-[#111133] text-[#111133] font-nav text-xs uppercase tracking-wider hover:bg-[#111133] hover:text-[#F7F7F9] transition-colors"
               >
                 Apply for Franchise
               </Link>
             </div>
           </div>
           <div className="lg:col-span-6">
-            <div className="border border-[#C5A46D]/40 p-3 bg-white">
+            <div className="border border-[#C9A66B]/40 p-3 bg-white">
               <img
                 src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
                 alt="Franchise business partnership office"
@@ -413,7 +413,7 @@ export default function HomePage() {
       <section className="py-24 md:py-32 bg-[#F0EEE8] border-t border-[#DDD8CE]">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 order-2 lg:order-1">
-            <div className="border border-[#C5A46D]/40 p-3 bg-[#FAF8F2]">
+            <div className="border border-[#C9A66B]/40 p-3 bg-[#F7F7F9]">
               <img
                 src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
                 alt="Engineers and builders on construction site"
@@ -438,7 +438,7 @@ export default function HomePage() {
                 '₹1,00,000 refundable security deposit (Terms Apply)',
               ].map((item) => (
                 <div key={item} className="flex items-start gap-2.5 text-sm text-[#252A28]">
-                  <Building2 className="w-4 h-4 text-[#C5A46D] shrink-0 mt-0.5" />
+                  <Building2 className="w-4 h-4 text-[#C9A66B] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </div>
               ))}
@@ -446,13 +446,13 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-4 pt-3">
               <Link
                 to="/builder/register"
-                className="px-6 py-3.5 bg-[#C5A46D] text-[#09251B] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c]"
+                className="px-6 py-3.5 bg-[#C9A66B] text-[#050522] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#b5935c]"
               >
                 Join Our Builder Network
               </Link>
               <Link
                 to="/builder-partnership"
-                className="px-6 py-3.5 border border-[#12372A] text-[#12372A] font-nav text-xs uppercase tracking-wider hover:bg-[#12372A] hover:text-[#FAF8F2] transition-colors"
+                className="px-6 py-3.5 border border-[#111133] text-[#111133] font-nav text-xs uppercase tracking-wider hover:bg-[#111133] hover:text-[#F7F7F9] transition-colors"
               >
                 Explore Builder Partnership
               </Link>

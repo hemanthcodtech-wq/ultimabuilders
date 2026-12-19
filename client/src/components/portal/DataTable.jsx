@@ -38,7 +38,7 @@ export default function DataTable({ title, columns, data = [], emptyMessage = 'N
   return (
     <div className="bg-white border border-[#E5E7EB] shadow-xs">
       <div className="p-4 border-b border-[#E5E7EB] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-2 bg-[#FAF8F2] border border-[#E5E7EB] px-3 py-1.5 rounded text-xs w-full sm:w-64">
+        <div className="flex items-center gap-2 bg-[#F7F7F9] border border-[#E5E7EB] px-3 py-1.5 rounded text-xs w-full sm:w-64">
           <Search className="w-3.5 h-3.5 text-[#64748B]" />
           <input
             type="text"
@@ -60,7 +60,7 @@ export default function DataTable({ title, columns, data = [], emptyMessage = 'N
               setPage(1);
             }}
             title="From Date"
-            className="px-2 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]"
+            className="px-2 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]"
           />
           <input
             type="date"
@@ -70,28 +70,28 @@ export default function DataTable({ title, columns, data = [], emptyMessage = 'N
               setPage(1);
             }}
             title="To Date"
-            className="px-2 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]"
+            className="px-2 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]"
           />
           <button
             type="button"
             onClick={handleExcel}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#E5E7EB] hover:bg-[#FAF8F2]"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#E5E7EB] hover:bg-[#F7F7F9]"
           >
-            <Download className="w-3.5 h-3.5 text-[#12372A]" />
+            <Download className="w-3.5 h-3.5 text-[#111133]" />
             <span>Excel</span>
           </button>
           <button
             type="button"
             onClick={handlePDF}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#E5E7EB] hover:bg-[#FAF8F2]"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#E5E7EB] hover:bg-[#F7F7F9]"
           >
-            <Download className="w-3.5 h-3.5 text-[#C5A46D]" />
+            <Download className="w-3.5 h-3.5 text-[#C9A66B]" />
             <span>PDF</span>
           </button>
           <button
             type="button"
             onClick={() => window.print()}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#E5E7EB] hover:bg-[#FAF8F2]"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 border border-[#E5E7EB] hover:bg-[#F7F7F9]"
           >
             <Printer className="w-3.5 h-3.5" />
             <span>Print</span>
@@ -102,7 +102,7 @@ export default function DataTable({ title, columns, data = [], emptyMessage = 'N
       <div className="overflow-x-auto">
         <table className="w-full text-left border-collapse text-xs">
           <thead>
-            <tr className="bg-[#FAF8F2] border-b border-[#E5E7EB] text-[#64748B] uppercase tracking-wider">
+            <tr className="bg-[#F7F7F9] border-b border-[#E5E7EB] text-[#64748B] uppercase tracking-wider">
               {columns.map((col) => (
                 <th key={col.accessor} className="p-3.5 font-semibold">
                   {col.header}
@@ -119,7 +119,7 @@ export default function DataTable({ title, columns, data = [], emptyMessage = 'N
               </tr>
             ) : (
               paginated.map((row, idx) => (
-                <tr key={row.id || idx} className="hover:bg-[#FAF8F2]/60">
+                <tr key={row.id || idx} className="hover:bg-[#F7F7F9]/60">
                   {columns.map((col) => (
                     <td key={col.accessor} className="p-3.5 text-[#252A28]">
                       {col.render ? col.render(row) : (row[col.accessor] ?? '-')}

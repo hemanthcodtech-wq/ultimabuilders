@@ -46,8 +46,8 @@ const BuilderMaterials = lazy(() => import('./pages/builder/BuilderMaterials'));
 
 function PageLoader() {
   return (
-    <div className="min-h-[60vh] flex items-center justify-center bg-[#FAF8F2]">
-      <div className="w-8 h-8 border-2 border-[#C5A46D] border-t-transparent rounded-full animate-spin" />
+    <div className="min-h-[60vh] flex items-center justify-center bg-[#F7F7F9]">
+      <div className="w-8 h-8 border-2 border-[#C9A66B] border-t-transparent rounded-full animate-spin" />
     </div>
   );
 }

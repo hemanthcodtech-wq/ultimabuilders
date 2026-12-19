@@ -67,13 +67,13 @@ export default function BuilderRegisterPage() {
         description="Submit your company profile and operating areas for verification by ULTIMA BUILDERS."
       />
 
-      <section className="py-20 bg-[#FAF8F2]">
+      <section className="py-20 bg-[#F7F7F9]">
         <div className="max-w-3xl mx-auto px-6">
           {refId ? (
-            <div className="p-10 bg-white border border-[#C5A46D] text-center space-y-3">
-              <CheckCircle2 className="w-12 h-12 text-[#12372A] mx-auto" />
-              <p className="font-nav text-xs uppercase tracking-widest text-[#C5A46D]">Reference: {refId}</p>
-              <h2 className="font-editorial text-3xl text-[#12372A]">Registration Submitted</h2>
+            <div className="p-10 bg-white border border-[#C9A66B] text-center space-y-3">
+              <CheckCircle2 className="w-12 h-12 text-[#111133] mx-auto" />
+              <p className="font-nav text-xs uppercase tracking-widest text-[#C9A66B]">Reference: {refId}</p>
+              <h2 className="font-editorial text-3xl text-[#111133]">Registration Submitted</h2>
               <p className="text-sm text-[#252A28]/80">
                 Thank you for registering with ULTIMA BUILDERS. Our verification team will review your
                 details and contact you regarding the next steps.
@@ -82,7 +82,7 @@ export default function BuilderRegisterPage() {
           ) : (
             <form onSubmit={handleSubmit} className="bg-white border border-[#DDD8CE] p-6 md:p-10 space-y-6 font-ui">
               <div className="flex justify-between border-b border-[#DDD8CE] pb-4 text-xs font-nav uppercase tracking-wider">
-                <span className="text-[#C5A46D] font-semibold">Step {step} of 3</span>
+                <span className="text-[#C9A66B] font-semibold">Step {step} of 3</span>
                 <span className="text-[#252A28]/60">
                   {step === 1 && 'Contact & Company'}
                   {step === 2 && 'Operating Area & Deposit'}
@@ -92,21 +92,21 @@ export default function BuilderRegisterPage() {
 
               {step === 1 && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <input required placeholder="Full Name *" value={form.fullName} onChange={(e) => update('fullName', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm" />
-                  <input required type="tel" inputMode="numeric" maxLength={10} pattern="\d{10}" title="Please enter a valid 10-digit phone number" placeholder="Phone Number (10 digits) *" value={form.phone} onChange={(e) => update('phone', e.target.value.replace(/\D/g, '').slice(0, 10))} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm" />
-                  <input required type="email" placeholder="Email Address *" value={form.email} onChange={(e) => update('email', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm" />
-                  <input required placeholder="Builder / Company Name *" value={form.companyName} onChange={(e) => update('companyName', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm" />
+                  <input required placeholder="Full Name *" value={form.fullName} onChange={(e) => update('fullName', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm" />
+                  <input required type="tel" inputMode="numeric" maxLength={10} pattern="\d{10}" title="Please enter a valid 10-digit phone number" placeholder="Phone Number (10 digits) *" value={form.phone} onChange={(e) => update('phone', e.target.value.replace(/\D/g, '').slice(0, 10))} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm" />
+                  <input required type="email" placeholder="Email Address *" value={form.email} onChange={(e) => update('email', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm" />
+                  <input required placeholder="Builder / Company Name *" value={form.companyName} onChange={(e) => update('companyName', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm" />
                 </div>
               )}
 
               {step === 2 && (
                 <div className="space-y-4">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <select value={form.state} onChange={(e) => setForm((p) => ({ ...p, state: e.target.value, city: '' }))} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm">
+                    <select value={form.state} onChange={(e) => setForm((p) => ({ ...p, state: e.target.value, city: '' }))} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm">
                       <option value="">Select Operating State</option>
                       {states.map((s) => <option key={s} value={s}>{s}</option>)}
                     </select>
-                    <select value={form.city} onChange={(e) => update('city', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#FAF8F2] text-sm">
+                    <select value={form.city} onChange={(e) => update('city', e.target.value)} className="px-3.5 py-2.5 border border-[#DDD8CE] bg-[#F7F7F9] text-sm">
                       <option value="">Select Operating City</option>
                       {cities.map((c) => <option key={c} value={c}>{c}</option>)}
                     </select>
@@ -120,7 +120,7 @@ export default function BuilderRegisterPage() {
                       multiple
                       accept="image/*,.pdf"
                       onChange={(e) => setFiles(e.target.files || [])}
-                      className="w-full px-3 py-2 border border-[#DDD8CE] bg-[#FAF8F2] text-xs"
+                      className="w-full px-3 py-2 border border-[#DDD8CE] bg-[#F7F7F9] text-xs"
                     />
                   </div>
                   <label className="flex items-start gap-2.5 text-xs">
@@ -132,7 +132,7 @@ export default function BuilderRegisterPage() {
 
               {step === 3 && (
                 <div className="space-y-4 text-sm">
-                  <div className="p-4 bg-[#FAF8F2] border border-[#DDD8CE] space-y-1">
+                  <div className="p-4 bg-[#F7F7F9] border border-[#DDD8CE] space-y-1">
                     <p><strong>Builder:</strong> {form.companyName} ({form.fullName})</p>
                     <p><strong>Operating Area:</strong> {form.city}, {form.state}</p>
                   </div>
@@ -146,12 +146,12 @@ export default function BuilderRegisterPage() {
               {error && <p className="text-xs text-red-700 bg-red-50 border border-red-200 p-3">{error}</p>}
               <div className="flex justify-between pt-4 border-t border-[#DDD8CE]">
                 {step > 1 ? (
-                  <button type="button" onClick={() => setStep((s) => s - 1)} className="px-6 py-2.5 border border-[#12372A] text-[#12372A] font-nav text-xs uppercase tracking-wider">Back</button>
+                  <button type="button" onClick={() => setStep((s) => s - 1)} className="px-6 py-2.5 border border-[#111133] text-[#111133] font-nav text-xs uppercase tracking-wider">Back</button>
                 ) : <div />}
                 {step < 3 ? (
-                  <button type="button" onClick={() => setStep((s) => s + 1)} className="px-6 py-2.5 bg-[#12372A] text-[#FAF8F2] font-nav text-xs uppercase tracking-wider">Continue</button>
+                  <button type="button" onClick={() => setStep((s) => s + 1)} className="px-6 py-2.5 bg-[#111133] text-[#F7F7F9] font-nav text-xs uppercase tracking-wider">Continue</button>
                 ) : (
-                  <button type="submit" disabled={loading} className="px-7 py-3 bg-[#C5A46D] text-[#09251B] font-nav text-xs font-semibold uppercase tracking-wider disabled:opacity-60">
+                  <button type="submit" disabled={loading} className="px-7 py-3 bg-[#C9A66B] text-[#050522] font-nav text-xs font-semibold uppercase tracking-wider disabled:opacity-60">
                     {loading ? 'Submitting...' : 'Submit Registration'}
                   </button>
                 )}

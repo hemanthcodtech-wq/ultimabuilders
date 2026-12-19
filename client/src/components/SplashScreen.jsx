@@ -30,7 +30,7 @@ export default function SplashScreen({ onComplete }) {
           initial={{ clipPath: 'inset(0% 0% 0% 0%)' }}
           exit={{ clipPath: 'inset(0% 0% 100% 0%)' }}
           transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#09251B] text-[#FAF8F2] blueprint-grid-dark"
+          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#050522] text-[#F7F7F9] blueprint-grid-dark"
           aria-hidden="true"
         >
           <div className="relative flex flex-col items-center">
@@ -42,7 +42,7 @@ export default function SplashScreen({ onComplete }) {
             >
               <motion.path
                 d="M25 95 V30 L60 15 L95 30 V95"
-                stroke="#C5A46D"
+                stroke="#C9A66B"
                 strokeWidth="1.5"
                 initial={{ pathLength: 0, opacity: 0.4 }}
                 animate={{ pathLength: 1, opacity: 1 }}
@@ -50,7 +50,7 @@ export default function SplashScreen({ onComplete }) {
               />
               <motion.path
                 d="M38 38 V72 C38 84 48 92 60 92 C72 92 82 84 82 72 V38"
-                stroke="#C5A46D"
+                stroke="#C9A66B"
                 strokeWidth="2.5"
                 strokeLinecap="square"
                 initial={{ pathLength: 0 }}
@@ -65,11 +65,11 @@ export default function SplashScreen({ onComplete }) {
               transition={{ duration: 0.5, delay: 0.65 }}
               className="text-center"
             >
-              <p className="font-editorial text-2xl md:text-3xl tracking-[0.28em] text-[#FAF8F2] uppercase">
+              <p className="font-editorial text-2xl md:text-3xl tracking-[0.28em] text-[#F7F7F9] uppercase">
                 ULTIMA BUILDERS
               </p>
-              <div className="w-16 h-px bg-[#C5A46D] mx-auto my-3" />
-              <p className="font-nav text-xs md:text-sm tracking-[0.2em] text-[#C5A46D] uppercase">
+              <div className="w-16 h-px bg-[#C9A66B] mx-auto my-3" />
+              <p className="font-nav text-xs md:text-sm tracking-[0.2em] text-[#C9A66B] uppercase">
                 Building Dreams. Delivering Promises.
               </p>
             </motion.div>

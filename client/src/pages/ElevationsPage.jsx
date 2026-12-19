@@ -57,7 +57,7 @@ export default function ElevationsPage() {
           title={activeElevation.title}
           description={`${activeElevation.style} • ${activeElevation.floors} • ${activeElevation.plotDimensions}`}
         />
-        <section className="py-20 bg-[#FAF8F2]">
+        <section className="py-20 bg-[#F7F7F9]">
           <div className="max-w-5xl mx-auto px-6 space-y-8">
             <img
               src={activeElevation.image}
@@ -70,13 +70,13 @@ export default function ElevationsPage() {
             <div className="flex flex-wrap gap-4">
               <Link
                 to="/get-quote"
-                className="px-7 py-3.5 bg-[#12372A] text-[#FAF8F2] font-nav text-xs uppercase tracking-wider"
+                className="px-7 py-3.5 bg-[#111133] text-[#F7F7F9] font-nav text-xs uppercase tracking-wider"
               >
                 Enquire About This Design
               </Link>
               <Link
                 to="/elevations"
-                className="px-7 py-3.5 border border-[#12372A] text-[#12372A] font-nav text-xs uppercase tracking-wider"
+                className="px-7 py-3.5 border border-[#111133] text-[#111133] font-nav text-xs uppercase tracking-wider"
               >
                 Back to Catalogue
               </Link>
@@ -101,7 +101,7 @@ export default function ElevationsPage() {
         description="Browse our illustrative architectural elevation concepts across modern, contemporary, luxury, and traditional styles."
       />
 
-      <section className="py-16 bg-[#FAF8F2]">
+      <section className="py-16 bg-[#F7F7F9]">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-wrap gap-2 mb-10">
             {CATEGORIES.map((cat) => (
@@ -111,8 +111,8 @@ export default function ElevationsPage() {
                 onClick={() => setFilter(cat)}
                 className={`px-4 py-2 font-nav text-xs uppercase tracking-wider border transition-colors ${
                   filter === cat
-                    ? 'bg-[#12372A] text-[#FAF8F2] border-[#12372A]'
-                    : 'bg-white text-[#252A28] border-[#DDD8CE] hover:border-[#C5A46D]'
+                    ? 'bg-[#111133] text-[#F7F7F9] border-[#111133]'
+                    : 'bg-white text-[#252A28] border-[#DDD8CE] hover:border-[#C9A66B]'
                 }`}
               >
                 {cat}
@@ -129,34 +129,34 @@ export default function ElevationsPage() {
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <span className="absolute top-3 left-3 px-2.5 py-1 bg-[#09251B]/85 text-[#C5A46D] font-nav text-[10px] uppercase tracking-wider">
+                  <span className="absolute top-3 left-3 px-2.5 py-1 bg-[#050522]/85 text-[#C9A66B] font-nav text-[10px] uppercase tracking-wider">
                     Concept Render
                   </span>
                   <button
                     type="button"
                     onClick={() => setLightbox(item)}
                     aria-label={`Zoom ${item.title}`}
-                    className="absolute bottom-3 right-3 p-2 bg-[#09251B]/80 text-[#FAF8F2] hover:text-[#C5A46D]"
+                    className="absolute bottom-3 right-3 p-2 bg-[#050522]/80 text-[#F7F7F9] hover:text-[#C9A66B]"
                   >
                     <Maximize2 className="w-4 h-4" />
                   </button>
                 </div>
                 <div className="p-5 space-y-2">
-                  <p className="font-nav text-[11px] uppercase tracking-wider text-[#C5A46D]">{item.category}</p>
-                  <h2 className="font-editorial text-2xl text-[#12372A]">{item.title}</h2>
+                  <p className="font-nav text-[11px] uppercase tracking-wider text-[#C9A66B]">{item.category}</p>
+                  <h2 className="font-editorial text-2xl text-[#111133]">{item.title}</h2>
                   <p className="text-xs text-[#252A28]/70">
                     {item.style} • {item.floors} • {item.plotDimensions}
                   </p>
                   <div className="pt-3 flex items-center justify-between border-t border-[#DDD8CE]">
                     <Link
                       to={`/elevations/${item.slug}`}
-                      className="text-xs font-nav font-semibold uppercase tracking-wider text-[#12372A] hover:text-[#C5A46D]"
+                      className="text-xs font-nav font-semibold uppercase tracking-wider text-[#111133] hover:text-[#C9A66B]"
                     >
                       View Design
                     </Link>
                     <Link
                       to="/get-quote"
-                      className="text-xs font-nav uppercase tracking-wider text-[#C5A46D] hover:underline"
+                      className="text-xs font-nav uppercase tracking-wider text-[#C9A66B] hover:underline"
                     >
                       Enquire
                     </Link>
@@ -169,18 +169,18 @@ export default function ElevationsPage() {
       </section>
 
       {lightbox && (
-        <div className="fixed inset-0 z-50 bg-[#09251B]/95 flex items-center justify-center p-6">
+        <div className="fixed inset-0 z-50 bg-[#050522]/95 flex items-center justify-center p-6">
           <button
             type="button"
             onClick={() => setLightbox(null)}
             aria-label="Close lightbox"
-            className="absolute top-6 right-6 p-2 text-[#FAF8F2] hover:text-[#C5A46D]"
+            className="absolute top-6 right-6 p-2 text-[#F7F7F9] hover:text-[#C9A66B]"
           >
             <X className="w-7 h-7" />
           </button>
           <div className="max-w-4xl w-full">
             <img src={lightbox.image} alt={lightbox.title} className="w-full max-h-[80vh] object-contain" />
-            <p className="text-center font-editorial text-2xl text-[#FAF8F2] mt-4">{lightbox.title}</p>
+            <p className="text-center font-editorial text-2xl text-[#F7F7F9] mt-4">{lightbox.title}</p>
           </div>
         </div>
       )}

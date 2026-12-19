@@ -48,7 +48,7 @@ const FRANCHISE_MODULES = {
           Array.isArray(r.proof_urls) && r.proof_urls.length > 0 ? (
             <div className="flex flex-wrap gap-1.5">
               {r.proof_urls.map((url, idx) => (
-                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
                   Proof {idx + 1}
                 </a>
               ))}
@@ -87,7 +87,7 @@ const FRANCHISE_MODULES = {
         accessor: 'document_url',
         render: (r) =>
           r.document_url ? (
-            <a href={r.document_url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+            <a href={r.document_url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
               View Document
             </a>
           ) : (
@@ -162,7 +162,7 @@ const FRANCHISE_MODULES = {
         accessor: 'file_url',
         render: (r) =>
           r.file_url ? (
-            <a href={r.file_url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+            <a href={r.file_url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
               Download
             </a>
           ) : (
@@ -215,7 +215,7 @@ export default function FranchiseModulePage({ moduleKey }) {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">{cfg.title}</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">{cfg.title}</h1>
         <p className="text-xs text-[#64748B] mt-1">{cfg.description}</p>
       </div>
 

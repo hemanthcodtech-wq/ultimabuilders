@@ -90,7 +90,7 @@ export default function BuilderAssignedProjects() {
         <button
           type="button"
           onClick={() => openModal(r)}
-          className="px-2.5 py-1 bg-[#12372A] text-[#FAF8F2] text-[11px] font-semibold"
+          className="px-2.5 py-1 bg-[#111133] text-[#F7F7F9] text-[11px] font-semibold"
         >
           Update Progress / Proofs
         </button>
@@ -101,7 +101,7 @@ export default function BuilderAssignedProjects() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">My Assigned Projects</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">My Assigned Projects</h1>
         <p className="text-xs text-[#64748B] mt-1">
           View your company-allocated construction projects, update progress, and upload site proofs.
         </p>
@@ -115,11 +115,11 @@ export default function BuilderAssignedProjects() {
 
       {selected && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <form onSubmit={handleSave} className="bg-white border border-[#C5A46D] max-w-lg w-full p-6 space-y-4 shadow-xl text-xs">
+          <form onSubmit={handleSave} className="bg-white border border-[#C9A66B] max-w-lg w-full p-6 space-y-4 shadow-xl text-xs">
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{selected.project_code}</p>
-                <h3 className="font-nav text-base font-bold text-[#12372A]">{selected.project_name}</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{selected.project_code}</p>
+                <h3 className="font-nav text-base font-bold text-[#111133]">{selected.project_name}</h3>
               </div>
               <button type="button" onClick={() => setSelected(null)} className="px-2.5 py-1 border border-[#E5E7EB]">
                 Close
@@ -129,17 +129,17 @@ export default function BuilderAssignedProjects() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
                 <label className="block font-semibold uppercase mb-1">Current Stage</label>
-                <select value={stage} onChange={(e) => setStage(e.target.value)} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+                <select value={stage} onChange={(e) => setStage(e.target.value)} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                   {STAGES.map((s) => <option key={s}>{s}</option>)}
                 </select>
               </div>
               <div>
                 <label className="block font-semibold uppercase mb-1">Progress (%)</label>
-                <input type="number" min="0" max="100" value={progress} onChange={(e) => setProgress(e.target.value)} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
+                <input type="number" min="0" max="100" value={progress} onChange={(e) => setProgress(e.target.value)} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
               </div>
               <div className="sm:col-span-2">
                 <label className="block font-semibold uppercase mb-1">Project Status</label>
-                <select value={status} onChange={(e) => setStatus(e.target.value)} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+                <select value={status} onChange={(e) => setStatus(e.target.value)} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                   <option>In Progress</option>
                   <option>On Hold</option>
                   <option>Completed</option>
@@ -147,7 +147,7 @@ export default function BuilderAssignedProjects() {
               </div>
               <div className="sm:col-span-2">
                 <label className="block font-semibold uppercase mb-1">Upload Site Proofs (Images / PDF, max 5)</label>
-                <input type="file" multiple accept="image/*,.pdf" onChange={(e) => setFiles(e.target.files || [])} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
+                <input type="file" multiple accept="image/*,.pdf" onChange={(e) => setFiles(e.target.files || [])} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
               </div>
             </div>
 
@@ -156,7 +156,7 @@ export default function BuilderAssignedProjects() {
                 <p className="font-semibold uppercase text-[#64748B] mb-1.5">Uploaded Proofs</p>
                 <div className="flex flex-wrap gap-2">
                   {selected.proof_urls.map((url, idx) => (
-                    <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 bg-[#FAF8F2] border border-[#C5A46D] underline text-[#12372A]">
+                    <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 bg-[#F7F7F9] border border-[#C9A66B] underline text-[#111133]">
                       Proof {idx + 1}
                     </a>
                   ))}
@@ -168,7 +168,7 @@ export default function BuilderAssignedProjects() {
               <button type="button" onClick={() => setSelected(null)} className="px-4 py-2 border border-[#E5E7EB]">
                 Cancel
               </button>
-              <button type="submit" disabled={saving} className="px-5 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+              <button type="submit" disabled={saving} className="px-5 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
                 {saving ? 'Saving...' : 'Save Update'}
               </button>
             </div>

@@ -21,7 +21,7 @@ export default function FranchiseProfile() {
   return (
     <div className="max-w-4xl space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">My Profile &amp; Agreement</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">My Profile &amp; Agreement</h1>
         <p className="text-xs text-[#64748B] mt-1">
           Franchise partner details, allotted territory, and approved commission terms (read-only).
         </p>
@@ -45,13 +45,13 @@ export default function FranchiseProfile() {
         <div><span className="text-[#64748B] block">Account Status</span><strong>{profile?.account_status || '-'}</strong></div>
       </div>
 
-      <div className="bg-[#12372A] text-[#FAF8F2] p-6 border border-[#C5A46D]/40 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+      <div className="bg-[#111133] text-[#F7F7F9] p-6 border border-[#C9A66B]/40 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
         <div>
-          <p className="uppercase tracking-wider text-[#C5A46D] font-semibold">Franchise Fee</p>
+          <p className="uppercase tracking-wider text-[#C9A66B] font-semibold">Franchise Fee</p>
           <p className="text-base font-bold mt-1">₹2,00,000 — {profile?.fee_status || 'Verified'}</p>
         </div>
         <div>
-          <p className="uppercase tracking-wider text-[#C5A46D] font-semibold">Commission Structure (Read-Only)</p>
+          <p className="uppercase tracking-wider text-[#C9A66B] font-semibold">Commission Structure (Read-Only)</p>
           <p className="text-base font-bold mt-1">5% Territory / 7% Independent</p>
         </div>
       </div>

@@ -22,7 +22,7 @@ const MODULE_CONFIG = {
           <button
             type="button"
             onClick={() => window.dispatchEvent(new CustomEvent('lead-view', { detail: r }))}
-            className="px-2.5 py-1 bg-[#12372A] text-[#FAF8F2] text-[11px] font-semibold"
+            className="px-2.5 py-1 bg-[#111133] text-[#F7F7F9] text-[11px] font-semibold"
           >
             View
           </button>
@@ -52,7 +52,7 @@ const MODULE_CONFIG = {
             <button
               type="button"
               onClick={() => window.dispatchEvent(new CustomEvent('franchise-view', { detail: r }))}
-              className="px-2.5 py-1 bg-[#12372A] text-[#FAF8F2] text-[11px] font-semibold"
+              className="px-2.5 py-1 bg-[#111133] text-[#F7F7F9] text-[11px] font-semibold"
             >
               View
             </button>
@@ -114,7 +114,7 @@ const MODULE_CONFIG = {
             <button
               type="button"
               onClick={() => window.dispatchEvent(new CustomEvent('builder-view', { detail: r }))}
-              className="px-2.5 py-1 bg-[#12372A] text-[#FAF8F2] text-[11px] font-semibold"
+              className="px-2.5 py-1 bg-[#111133] text-[#F7F7F9] text-[11px] font-semibold"
             >
               View
             </button>
@@ -160,7 +160,7 @@ const MODULE_CONFIG = {
           Array.isArray(r.proof_urls) && r.proof_urls.length > 0 ? (
             <div className="flex flex-wrap gap-1.5">
               {r.proof_urls.map((url, idx) => (
-                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
                   Proof {idx + 1}
                 </a>
               ))}
@@ -177,7 +177,7 @@ const MODULE_CONFIG = {
           <button
             type="button"
             onClick={() => window.dispatchEvent(new CustomEvent('project-edit', { detail: r }))}
-            className="px-2.5 py-1 bg-[#12372A] text-[#FAF8F2] text-[11px] font-semibold"
+            className="px-2.5 py-1 bg-[#111133] text-[#F7F7F9] text-[11px] font-semibold"
           >
             Edit
           </button>
@@ -204,7 +204,7 @@ const MODULE_CONFIG = {
               href={r.document_url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#12372A] underline font-semibold hover:text-[#C5A46D]"
+              className="text-[#111133] underline font-semibold hover:text-[#C9A66B]"
             >
               View Document
             </a>
@@ -248,7 +248,7 @@ const MODULE_CONFIG = {
           Array.isArray(r.proof_urls) && r.proof_urls.length > 0 ? (
             <div className="flex flex-wrap gap-1.5">
               {r.proof_urls.map((url, idx) => (
-                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
                   Proof {idx + 1}
                 </a>
               ))}
@@ -332,7 +332,7 @@ const MODULE_CONFIG = {
           Array.isArray(r.image_urls) && r.image_urls.length > 0 ? (
             <div className="flex flex-wrap gap-1.5">
               {r.image_urls.map((url, idx) => (
-                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+                <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
                   Img {idx + 1}
                 </a>
               ))}
@@ -394,7 +394,7 @@ const MODULE_CONFIG = {
         accessor: 'file_url',
         render: (r) =>
           r.file_url ? (
-            <a href={r.file_url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+            <a href={r.file_url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
               View / Download
             </a>
           ) : (
@@ -429,7 +429,7 @@ const MODULE_CONFIG = {
         accessor: 'image_url',
         render: (r) =>
           r.image_url ? (
-            <a href={r.image_url} target="_blank" rel="noopener noreferrer" className="text-[#12372A] underline font-semibold">
+            <a href={r.image_url} target="_blank" rel="noopener noreferrer" className="text-[#111133] underline font-semibold">
               View Image
             </a>
           ) : (
@@ -847,14 +847,14 @@ export default function AdminModulePage({ moduleKey }) {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="font-nav text-2xl font-bold text-[#12372A]">{cfg.title}</h1>
+          <h1 className="font-nav text-2xl font-bold text-[#111133]">{cfg.title}</h1>
           <p className="text-xs text-[#64748B] mt-1">{cfg.description}</p>
         </div>
         {(moduleKey === 'territories' || moduleKey === 'website' || moduleKey === 'claims' || moduleKey === 'materials' || moduleKey === 'payments' || moduleKey === 'elevations' || moduleKey === 'projects') && (
           <button
             type="button"
             onClick={() => setCreateOpen(true)}
-            className="px-4 py-2 bg-[#12372A] text-[#FAF8F2] text-xs font-semibold uppercase tracking-wider"
+            className="px-4 py-2 bg-[#111133] text-[#F7F7F9] text-xs font-semibold uppercase tracking-wider"
           >
             {moduleKey === 'website'
               ? '+ Upload Marketing Material'
@@ -874,11 +874,11 @@ export default function AdminModulePage({ moduleKey }) {
       </div>
 
       {createOpen && moduleKey === 'elevations' && (
-        <form onSubmit={handleCreateElevation} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">Add Elevation Design</p>
+        <form onSubmit={handleCreateElevation} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">Add Elevation Design</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <input required placeholder="Elevation Title *" value={elevationForm.title} onChange={(e) => setElevationForm((p) => ({ ...p, title: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <select value={elevationForm.category} onChange={(e) => setElevationForm((p) => ({ ...p, category: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <input required placeholder="Elevation Title *" value={elevationForm.title} onChange={(e) => setElevationForm((p) => ({ ...p, title: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <select value={elevationForm.category} onChange={(e) => setElevationForm((p) => ({ ...p, category: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>Modern Elevations</option>
               <option>Villa Elevations</option>
               <option>Duplex Elevations</option>
@@ -886,13 +886,13 @@ export default function AdminModulePage({ moduleKey }) {
               <option>Minimalist Elevations</option>
               <option>Traditional Elevations</option>
             </select>
-            <input placeholder="Architectural Style" value={elevationForm.style} onChange={(e) => setElevationForm((p) => ({ ...p, style: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Floors (e.g. G + 1)" value={elevationForm.floors} onChange={(e) => setElevationForm((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Plot Dimensions (e.g. 40 × 60 ft)" value={elevationForm.plot_dimensions} onChange={(e) => setElevationForm((p) => ({ ...p, plot_dimensions: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input required type="file" accept="image/*" onChange={(e) => setElevationForm((p) => ({ ...p, image: e.target.files?.[0] || null }))} className="px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
+            <input placeholder="Architectural Style" value={elevationForm.style} onChange={(e) => setElevationForm((p) => ({ ...p, style: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Floors (e.g. G + 1)" value={elevationForm.floors} onChange={(e) => setElevationForm((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Plot Dimensions (e.g. 40 × 60 ft)" value={elevationForm.plot_dimensions} onChange={(e) => setElevationForm((p) => ({ ...p, plot_dimensions: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input required type="file" accept="image/*" onChange={(e) => setElevationForm((p) => ({ ...p, image: e.target.files?.[0] || null }))} className="px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
           </div>
           <div className="flex gap-2">
-            <button type="submit" disabled={savingElevation} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={savingElevation} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {savingElevation ? 'Uploading...' : 'Save Elevation'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -901,18 +901,18 @@ export default function AdminModulePage({ moduleKey }) {
       )}
 
       {createOpen && moduleKey === 'projects' && (
-        <form onSubmit={handleCreateProject} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">Create Construction Project</p>
+        <form onSubmit={handleCreateProject} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">Create Construction Project</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <input required placeholder="Project Name *" value={projectForm.project_name} onChange={(e) => setProjectForm((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Customer Name" value={projectForm.customer_name} onChange={(e) => setProjectForm((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input required placeholder="Location *" value={projectForm.location} onChange={(e) => setProjectForm((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Built-Up Area (e.g. 3200 Sq. Ft.)" value={projectForm.built_up_area} onChange={(e) => setProjectForm((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Floors (e.g. G + 2)" value={projectForm.floors} onChange={(e) => setProjectForm((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input type="file" accept="image/*" onChange={(e) => setProjectForm((p) => ({ ...p, image: e.target.files?.[0] || null }))} className="px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
+            <input required placeholder="Project Name *" value={projectForm.project_name} onChange={(e) => setProjectForm((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Customer Name" value={projectForm.customer_name} onChange={(e) => setProjectForm((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input required placeholder="Location *" value={projectForm.location} onChange={(e) => setProjectForm((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Built-Up Area (e.g. 3200 Sq. Ft.)" value={projectForm.built_up_area} onChange={(e) => setProjectForm((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Floors (e.g. G + 2)" value={projectForm.floors} onChange={(e) => setProjectForm((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input type="file" accept="image/*" onChange={(e) => setProjectForm((p) => ({ ...p, image: e.target.files?.[0] || null }))} className="px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
           </div>
           <div className="flex gap-2">
-            <button type="submit" disabled={savingProject} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={savingProject} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {savingProject ? 'Creating...' : 'Save & Publish Project'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -921,10 +921,10 @@ export default function AdminModulePage({ moduleKey }) {
       )}
 
       {createOpen && moduleKey === 'payments' && (
-        <form onSubmit={handleCreatePayment} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">Record Payment</p>
+        <form onSubmit={handleCreatePayment} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">Record Payment</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <select value={paymentForm.transaction_type} onChange={(e) => setPaymentForm((p) => ({ ...p, transaction_type: e.target.value, party_name: '' }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <select value={paymentForm.transaction_type} onChange={(e) => setPaymentForm((p) => ({ ...p, transaction_type: e.target.value, party_name: '' }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>Construction Payment</option>
               <option>Franchise Fee</option>
               <option>Builder Security Deposit</option>
@@ -938,7 +938,7 @@ export default function AdminModulePage({ moduleKey }) {
                   placeholder="Search franchise name / code..."
                   value={franchiseSearch}
                   onChange={(e) => setFranchiseSearch(e.target.value)}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
                 <select
                   required
@@ -957,7 +957,7 @@ export default function AdminModulePage({ moduleKey }) {
                       amount: p.transaction_type === 'Commission Payout' && pendingAmt > 0 ? String(pendingAmt) : p.amount,
                     }));
                   }}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 >
                   <option value="">Select Franchise Partner *</option>
                   {franchisesList
@@ -978,9 +978,9 @@ export default function AdminModulePage({ moduleKey }) {
                         .reduce((sum, c) => sum + (Number(c.commission_amount || 0) - Number(c.amount_paid || 0)), 0)
                     : 0;
                   return (
-                    <div className="px-3 py-2 border border-[#C5A46D]/40 bg-[#FAF8F2] text-[11px] flex items-center justify-between">
+                    <div className="px-3 py-2 border border-[#C9A66B]/40 bg-[#F7F7F9] text-[11px] flex items-center justify-between">
                       <span>Pending Commission:</span>
-                      <strong className="text-[#12372A]">₹{pendingAmt.toLocaleString('en-IN')}</strong>
+                      <strong className="text-[#111133]">₹{pendingAmt.toLocaleString('en-IN')}</strong>
                     </div>
                   );
                 })()}
@@ -991,13 +991,13 @@ export default function AdminModulePage({ moduleKey }) {
                   placeholder="Search builder company / code..."
                   value={builderSearch}
                   onChange={(e) => setBuilderSearch(e.target.value)}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
                 <select
                   required
                   value={paymentForm.party_name}
                   onChange={(e) => setPaymentForm((p) => ({ ...p, party_name: e.target.value }))}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 >
                   <option value="">Select Builder *</option>
                   {buildersList
@@ -1012,10 +1012,10 @@ export default function AdminModulePage({ moduleKey }) {
                 </select>
               </>
             ) : (
-              <input required placeholder="Party / Customer / Builder Name *" value={paymentForm.party_name} onChange={(e) => setPaymentForm((p) => ({ ...p, party_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
+              <input required placeholder="Party / Customer / Builder Name *" value={paymentForm.party_name} onChange={(e) => setPaymentForm((p) => ({ ...p, party_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
             )}
-            <input required type="number" placeholder="Amount (₹) *" value={paymentForm.amount} onChange={(e) => setPaymentForm((p) => ({ ...p, amount: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <select value={paymentForm.payment_method} onChange={(e) => setPaymentForm((p) => ({ ...p, payment_method: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <input required type="number" placeholder="Amount (₹) *" value={paymentForm.amount} onChange={(e) => setPaymentForm((p) => ({ ...p, amount: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <select value={paymentForm.payment_method} onChange={(e) => setPaymentForm((p) => ({ ...p, payment_method: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>Bank Transfer</option>
               <option>UPI</option>
               <option>Cheque</option>
@@ -1025,7 +1025,7 @@ export default function AdminModulePage({ moduleKey }) {
               placeholder="Transaction ID / UTR / Ref (Optional)"
               value={paymentForm.transaction_reference}
               onChange={(e) => setPaymentForm((p) => ({ ...p, transaction_reference: e.target.value }))}
-              className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+              className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
             />
             {paymentForm.transaction_type === 'Construction Payment' && (
               <>
@@ -1042,7 +1042,7 @@ export default function AdminModulePage({ moduleKey }) {
                       business_source: autoSource,
                     }));
                   }}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 >
                   <option value="">Select Project (for Franchise %)</option>
                   {projectsList.map((pr) => (
@@ -1055,11 +1055,11 @@ export default function AdminModulePage({ moduleKey }) {
                   const selProj = projectsList.find((pr) => String(pr.id) === String(paymentForm.project_id));
                   if (!selProj) return null;
                   return (
-                    <div className="px-3 py-2 border border-[#C5A46D]/40 bg-[#FAF8F2] text-[11px] flex items-center justify-between">
+                    <div className="px-3 py-2 border border-[#C9A66B]/40 bg-[#F7F7F9] text-[11px] flex items-center justify-between">
                       <span>
                         Franchise: <strong>{selProj.franchise_name || 'Unassigned'}</strong>
                       </span>
-                      <span className="text-[#12372A] font-semibold">
+                      <span className="text-[#111133] font-semibold">
                         {paymentForm.business_source === 'Independent' ? 'Independent (7%)' : 'Company / Territory (5%)'}
                       </span>
                     </div>
@@ -1069,7 +1069,7 @@ export default function AdminModulePage({ moduleKey }) {
             )}
           </div>
           <div className="flex gap-2">
-            <button type="submit" disabled={savingPayment} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={savingPayment} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {savingPayment ? 'Recording...' : 'Save Payment'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -1078,11 +1078,11 @@ export default function AdminModulePage({ moduleKey }) {
       )}
 
       {createOpen && moduleKey === 'materials' && (
-        <form onSubmit={handleCreateMaterial} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">Add Approved Material</p>
+        <form onSubmit={handleCreateMaterial} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">Add Approved Material</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <input required placeholder="Material Name *" value={materialForm.material_name} onChange={(e) => setMaterialForm((p) => ({ ...p, material_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <select value={materialForm.category} onChange={(e) => setMaterialForm((p) => ({ ...p, category: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <input required placeholder="Material Name *" value={materialForm.material_name} onChange={(e) => setMaterialForm((p) => ({ ...p, material_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <select value={materialForm.category} onChange={(e) => setMaterialForm((p) => ({ ...p, category: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>Cement</option>
               <option>Steel</option>
               <option>Sand</option>
@@ -1092,12 +1092,12 @@ export default function AdminModulePage({ moduleKey }) {
               <option>Flooring</option>
               <option>Painting</option>
             </select>
-            <input required placeholder="Approved Brand *" value={materialForm.approved_brand} onChange={(e) => setMaterialForm((p) => ({ ...p, approved_brand: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Specification (e.g. OPC 53 Grade)" value={materialForm.specification} onChange={(e) => setMaterialForm((p) => ({ ...p, specification: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2] sm:col-span-2" />
-            <input placeholder="Unit (e.g. Bag, Ton, Sq. Ft.)" value={materialForm.unit} onChange={(e) => setMaterialForm((p) => ({ ...p, unit: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
+            <input required placeholder="Approved Brand *" value={materialForm.approved_brand} onChange={(e) => setMaterialForm((p) => ({ ...p, approved_brand: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Specification (e.g. OPC 53 Grade)" value={materialForm.specification} onChange={(e) => setMaterialForm((p) => ({ ...p, specification: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9] sm:col-span-2" />
+            <input placeholder="Unit (e.g. Bag, Ton, Sq. Ft.)" value={materialForm.unit} onChange={(e) => setMaterialForm((p) => ({ ...p, unit: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
           </div>
           <div className="flex gap-2">
-            <button type="submit" disabled={savingMaterial} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={savingMaterial} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {savingMaterial ? 'Saving...' : 'Save Material'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -1106,20 +1106,20 @@ export default function AdminModulePage({ moduleKey }) {
       )}
 
       {createOpen && moduleKey === 'claims' && (
-        <form onSubmit={handleCreateClaim} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">Record Claim</p>
+        <form onSubmit={handleCreateClaim} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">Record Claim</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <select value={claimForm.claim_type} onChange={(e) => setClaimForm((p) => ({ ...p, claim_type: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <select value={claimForm.claim_type} onChange={(e) => setClaimForm((p) => ({ ...p, claim_type: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>10-Year Structural Warranty</option>
               <option>₹20,000 Monthly Delay Compensation</option>
             </select>
-            <input required placeholder="Customer Name *" value={claimForm.customer_name} onChange={(e) => setClaimForm((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Project Code" value={claimForm.project_code} onChange={(e) => setClaimForm((p) => ({ ...p, project_code: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input type="number" placeholder="Claim Amount (₹)" value={claimForm.amount} onChange={(e) => setClaimForm((p) => ({ ...p, amount: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
+            <input required placeholder="Customer Name *" value={claimForm.customer_name} onChange={(e) => setClaimForm((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Project Code" value={claimForm.project_code} onChange={(e) => setClaimForm((p) => ({ ...p, project_code: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input type="number" placeholder="Claim Amount (₹)" value={claimForm.amount} onChange={(e) => setClaimForm((p) => ({ ...p, amount: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
           </div>
-          <textarea rows={2} placeholder="Description" value={claimForm.description} onChange={(e) => setClaimForm((p) => ({ ...p, description: e.target.value }))} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
+          <textarea rows={2} placeholder="Description" value={claimForm.description} onChange={(e) => setClaimForm((p) => ({ ...p, description: e.target.value }))} className="w-full px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
           <div className="flex gap-2">
-            <button type="submit" disabled={savingClaim} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={savingClaim} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {savingClaim ? 'Saving...' : 'Save Claim'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -1128,24 +1128,24 @@ export default function AdminModulePage({ moduleKey }) {
       )}
 
       {createOpen && moduleKey === 'website' && (
-        <form onSubmit={handleUploadMarketing} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">Upload Marketing Material</p>
+        <form onSubmit={handleUploadMarketing} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">Upload Marketing Material</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <input required placeholder="Material Title *" value={marketingForm.title} onChange={(e) => setMarketingForm((p) => ({ ...p, title: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <select value={marketingForm.category} onChange={(e) => setMarketingForm((p) => ({ ...p, category: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <input required placeholder="Material Title *" value={marketingForm.title} onChange={(e) => setMarketingForm((p) => ({ ...p, title: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <select value={marketingForm.category} onChange={(e) => setMarketingForm((p) => ({ ...p, category: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>Company Brochures</option>
               <option>Social Media Posters</option>
               <option>Elevation Designs</option>
               <option>Brand Guidelines</option>
             </select>
-            <select value={marketingForm.file_type} onChange={(e) => setMarketingForm((p) => ({ ...p, file_type: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <select value={marketingForm.file_type} onChange={(e) => setMarketingForm((p) => ({ ...p, file_type: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option>PDF</option>
               <option>Image</option>
             </select>
-            <input required type="file" accept=".pdf,image/*" onChange={(e) => setMarketingForm((p) => ({ ...p, file: e.target.files?.[0] || null }))} className="px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]" />
+            <input required type="file" accept=".pdf,image/*" onChange={(e) => setMarketingForm((p) => ({ ...p, file: e.target.files?.[0] || null }))} className="px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]" />
           </div>
           <div className="flex gap-2">
-            <button type="submit" disabled={uploadingMarketing} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={uploadingMarketing} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {uploadingMarketing ? 'Uploading...' : 'Upload Material'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -1154,22 +1154,22 @@ export default function AdminModulePage({ moduleKey }) {
       )}
 
       {createOpen && moduleKey === 'territories' && (
-        <form onSubmit={handleCreateTerritory} className="bg-white border border-[#C5A46D] p-5 space-y-4 text-xs">
-          <p className="font-semibold uppercase tracking-wider text-[#12372A]">New Territory</p>
+        <form onSubmit={handleCreateTerritory} className="bg-white border border-[#C9A66B] p-5 space-y-4 text-xs">
+          <p className="font-semibold uppercase tracking-wider text-[#111133]">New Territory</p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            <input required placeholder="State *" value={newTerritory.state} onChange={(e) => setNewTerritory((p) => ({ ...p, state: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input required placeholder="District *" value={newTerritory.district} onChange={(e) => setNewTerritory((p) => ({ ...p, district: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input required placeholder="City *" value={newTerritory.city} onChange={(e) => setNewTerritory((p) => ({ ...p, city: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input required placeholder="Area Name *" value={newTerritory.area_name} onChange={(e) => setNewTerritory((p) => ({ ...p, area_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <input placeholder="Pincodes (comma separated)" value={newTerritory.pincodes} onChange={(e) => setNewTerritory((p) => ({ ...p, pincodes: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-            <select value={newTerritory.status} onChange={(e) => setNewTerritory((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+            <input required placeholder="State *" value={newTerritory.state} onChange={(e) => setNewTerritory((p) => ({ ...p, state: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input required placeholder="District *" value={newTerritory.district} onChange={(e) => setNewTerritory((p) => ({ ...p, district: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input required placeholder="City *" value={newTerritory.city} onChange={(e) => setNewTerritory((p) => ({ ...p, city: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input required placeholder="Area Name *" value={newTerritory.area_name} onChange={(e) => setNewTerritory((p) => ({ ...p, area_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <input placeholder="Pincodes (comma separated)" value={newTerritory.pincodes} onChange={(e) => setNewTerritory((p) => ({ ...p, pincodes: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+            <select value={newTerritory.status} onChange={(e) => setNewTerritory((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
               <option value="Available">Available</option>
               <option value="Active">Active</option>
               <option value="Reserved">Reserved</option>
             </select>
           </div>
           <div className="flex gap-2">
-            <button type="submit" disabled={savingTerritory} className="px-4 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+            <button type="submit" disabled={savingTerritory} className="px-4 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
               {savingTerritory ? 'Saving...' : 'Save Territory'}
             </button>
             <button type="button" onClick={() => setCreateOpen(false)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
@@ -1183,7 +1183,7 @@ export default function AdminModulePage({ moduleKey }) {
         <>
           {moduleKey === 'quotations' && (
             <div className="flex items-center gap-3">
-              <label className="text-xs font-semibold uppercase tracking-wider text-[#12372A]">
+              <label className="text-xs font-semibold uppercase tracking-wider text-[#111133]">
                 Filter by Project:
               </label>
               <select
@@ -1212,11 +1212,11 @@ export default function AdminModulePage({ moduleKey }) {
 
       {selectedApp && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <div className="bg-white border border-[#C5A46D] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
+          <div className="bg-white border border-[#C9A66B] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{selectedApp.reference_id}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Franchise Application Details</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{selectedApp.reference_id}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Franchise Application Details</h3>
               </div>
               <button type="button" onClick={() => setSelectedApp(null)} className="text-xs px-3 py-1 border border-[#E5E7EB]">
                 Close
@@ -1294,25 +1294,25 @@ export default function AdminModulePage({ moduleKey }) {
                 setSavingProject(false);
               }
             }}
-            className="bg-white border border-[#C5A46D] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
+            className="bg-white border border-[#C9A66B] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
           >
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{editingProject.project_code}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Edit Project</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{editingProject.project_code}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Edit Project</h3>
               </div>
               <button type="button" onClick={() => setEditingProject(null)} className="px-3 py-1 border border-[#E5E7EB]">
                 Close
               </button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Upcoming</option>
                 <option>Assigned</option>
                 <option>In Progress</option>
@@ -1320,7 +1320,7 @@ export default function AdminModulePage({ moduleKey }) {
                 <option>Completed</option>
                 <option>Cancelled</option>
               </select>
-              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Draft</option>
                 <option>Published</option>
                 <option>Assigned</option>
@@ -1332,13 +1332,13 @@ export default function AdminModulePage({ moduleKey }) {
                   type="file"
                   accept="image/*"
                   onChange={(e) => setEditingProject((p) => ({ ...p, newImage: e.target.files?.[0] || null }))}
-                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
               </div>
             </div>
             <div className="flex justify-end gap-2 pt-3 border-t border-[#E5E7EB]">
               <button type="button" onClick={() => setEditingProject(null)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
-              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
                 {savingProject ? 'Saving...' : 'Save Changes'}
               </button>
             </div>
@@ -1348,11 +1348,11 @@ export default function AdminModulePage({ moduleKey }) {
 
       {selectedLead && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <div className="bg-white border border-[#C5A46D] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
+          <div className="bg-white border border-[#C9A66B] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{selectedLead.reference_id}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Customer Enquiry Details</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{selectedLead.reference_id}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Customer Enquiry Details</h3>
               </div>
               <button type="button" onClick={() => setSelectedLead(null)} className="text-xs px-3 py-1 border border-[#E5E7EB]">
                 Close
@@ -1375,21 +1375,21 @@ export default function AdminModulePage({ moduleKey }) {
             </div>
 
             {selectedLead.notes && (
-              <div className="text-xs p-3 bg-[#FAF8F2] border border-[#E5E7EB]">
+              <div className="text-xs p-3 bg-[#F7F7F9] border border-[#E5E7EB]">
                 <span className="text-[#64748B] block mb-1">Additional Requirements</span>
                 <p>{selectedLead.notes}</p>
               </div>
             )}
 
             <div className="pt-4 border-t border-[#E5E7EB] space-y-3 text-xs">
-              <p className="font-semibold uppercase tracking-wider text-[#12372A]">
+              <p className="font-semibold uppercase tracking-wider text-[#111133]">
                 Assign to Franchise &amp; Create Project
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <select
                   value={assignFranchiseId}
                   onChange={(e) => setAssignFranchiseId(e.target.value)}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 >
                   <option value="">Select Franchise Partner</option>
                   {franchisesList.map((f) => (
@@ -1402,7 +1402,7 @@ export default function AdminModulePage({ moduleKey }) {
                   value={assignProjectName}
                   onChange={(e) => setAssignProjectName(e.target.value)}
                   placeholder="Project Name"
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
               </div>
               <button
@@ -1473,25 +1473,25 @@ export default function AdminModulePage({ moduleKey }) {
                 setSavingProject(false);
               }
             }}
-            className="bg-white border border-[#C5A46D] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
+            className="bg-white border border-[#C9A66B] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
           >
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{editingProject.project_code}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Edit Project</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{editingProject.project_code}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Edit Project</h3>
               </div>
               <button type="button" onClick={() => setEditingProject(null)} className="px-3 py-1 border border-[#E5E7EB]">
                 Close
               </button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Upcoming</option>
                 <option>Assigned</option>
                 <option>In Progress</option>
@@ -1499,7 +1499,7 @@ export default function AdminModulePage({ moduleKey }) {
                 <option>Completed</option>
                 <option>Cancelled</option>
               </select>
-              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Draft</option>
                 <option>Published</option>
                 <option>Assigned</option>
@@ -1511,13 +1511,13 @@ export default function AdminModulePage({ moduleKey }) {
                   type="file"
                   accept="image/*"
                   onChange={(e) => setEditingProject((p) => ({ ...p, newImage: e.target.files?.[0] || null }))}
-                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
               </div>
             </div>
             <div className="flex justify-end gap-2 pt-3 border-t border-[#E5E7EB]">
               <button type="button" onClick={() => setEditingProject(null)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
-              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
                 {savingProject ? 'Saving...' : 'Save Changes'}
               </button>
             </div>
@@ -1527,11 +1527,11 @@ export default function AdminModulePage({ moduleKey }) {
 
       {selectedBuilder && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <div className="bg-white border border-[#C5A46D] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
+          <div className="bg-white border border-[#C9A66B] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{selectedBuilder.reference_id}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Builder Registration Details</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{selectedBuilder.reference_id}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Builder Registration Details</h3>
               </div>
               <button type="button" onClick={() => setSelectedBuilder(null)} className="text-xs px-3 py-1 border border-[#E5E7EB]">
                 Close
@@ -1554,7 +1554,7 @@ export default function AdminModulePage({ moduleKey }) {
               {Array.isArray(selectedBuilder.portfolio_urls) && selectedBuilder.portfolio_urls.length > 0 ? (
                 <div className="flex flex-wrap gap-2">
                   {selectedBuilder.portfolio_urls.map((url, idx) => (
-                    <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 bg-[#FAF8F2] border border-[#C5A46D] text-[#12372A] underline">
+                    <a key={idx} href={url} target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 bg-[#F7F7F9] border border-[#C9A66B] text-[#111133] underline">
                       Document {idx + 1}
                     </a>
                   ))}
@@ -1626,25 +1626,25 @@ export default function AdminModulePage({ moduleKey }) {
                 setSavingProject(false);
               }
             }}
-            className="bg-white border border-[#C5A46D] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
+            className="bg-white border border-[#C9A66B] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
           >
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{editingProject.project_code}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Edit Project</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{editingProject.project_code}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Edit Project</h3>
               </div>
               <button type="button" onClick={() => setEditingProject(null)} className="px-3 py-1 border border-[#E5E7EB]">
                 Close
               </button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Upcoming</option>
                 <option>Assigned</option>
                 <option>In Progress</option>
@@ -1652,7 +1652,7 @@ export default function AdminModulePage({ moduleKey }) {
                 <option>Completed</option>
                 <option>Cancelled</option>
               </select>
-              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Draft</option>
                 <option>Published</option>
                 <option>Assigned</option>
@@ -1664,13 +1664,13 @@ export default function AdminModulePage({ moduleKey }) {
                   type="file"
                   accept="image/*"
                   onChange={(e) => setEditingProject((p) => ({ ...p, newImage: e.target.files?.[0] || null }))}
-                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
               </div>
             </div>
             <div className="flex justify-end gap-2 pt-3 border-t border-[#E5E7EB]">
               <button type="button" onClick={() => setEditingProject(null)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
-              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
                 {savingProject ? 'Saving...' : 'Save Changes'}
               </button>
             </div>
@@ -1680,11 +1680,11 @@ export default function AdminModulePage({ moduleKey }) {
 
       {selectedLead && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <div className="bg-white border border-[#C5A46D] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
+          <div className="bg-white border border-[#C9A66B] max-w-2xl w-full p-6 space-y-5 shadow-xl max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{selectedLead.reference_id}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Customer Enquiry Details</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{selectedLead.reference_id}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Customer Enquiry Details</h3>
               </div>
               <button type="button" onClick={() => setSelectedLead(null)} className="text-xs px-3 py-1 border border-[#E5E7EB]">
                 Close
@@ -1707,21 +1707,21 @@ export default function AdminModulePage({ moduleKey }) {
             </div>
 
             {selectedLead.notes && (
-              <div className="text-xs p-3 bg-[#FAF8F2] border border-[#E5E7EB]">
+              <div className="text-xs p-3 bg-[#F7F7F9] border border-[#E5E7EB]">
                 <span className="text-[#64748B] block mb-1">Additional Requirements</span>
                 <p>{selectedLead.notes}</p>
               </div>
             )}
 
             <div className="pt-4 border-t border-[#E5E7EB] space-y-3 text-xs">
-              <p className="font-semibold uppercase tracking-wider text-[#12372A]">
+              <p className="font-semibold uppercase tracking-wider text-[#111133]">
                 Assign to Franchise &amp; Create Project
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <select
                   value={assignFranchiseId}
                   onChange={(e) => setAssignFranchiseId(e.target.value)}
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 >
                   <option value="">Select Franchise Partner</option>
                   {franchisesList.map((f) => (
@@ -1734,7 +1734,7 @@ export default function AdminModulePage({ moduleKey }) {
                   value={assignProjectName}
                   onChange={(e) => setAssignProjectName(e.target.value)}
                   placeholder="Project Name"
-                  className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
               </div>
               <button
@@ -1805,25 +1805,25 @@ export default function AdminModulePage({ moduleKey }) {
                 setSavingProject(false);
               }
             }}
-            className="bg-white border border-[#C5A46D] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
+            className="bg-white border border-[#C9A66B] max-w-xl w-full p-6 space-y-4 shadow-xl text-xs"
           >
             <div className="flex items-center justify-between border-b border-[#E5E7EB] pb-3">
               <div>
-                <p className="text-[11px] uppercase tracking-widest text-[#C5A46D]">{editingProject.project_code}</p>
-                <h3 className="font-nav text-lg font-bold text-[#12372A]">Edit Project</h3>
+                <p className="text-[11px] uppercase tracking-widest text-[#C9A66B]">{editingProject.project_code}</p>
+                <h3 className="font-nav text-lg font-bold text-[#111133]">Edit Project</h3>
               </div>
               <button type="button" onClick={() => setEditingProject(null)} className="px-3 py-1 border border-[#E5E7EB]">
                 Close
               </button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]" />
-              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <input required placeholder="Project Name *" value={editingProject.project_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, project_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Customer Name" value={editingProject.customer_name || ''} onChange={(e) => setEditingProject((p) => ({ ...p, customer_name: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input required placeholder="Location *" value={editingProject.location || ''} onChange={(e) => setEditingProject((p) => ({ ...p, location: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Built-Up Area" value={editingProject.built_up_area || ''} onChange={(e) => setEditingProject((p) => ({ ...p, built_up_area: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input placeholder="Floors" value={editingProject.floors || ''} onChange={(e) => setEditingProject((p) => ({ ...p, floors: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <input type="number" min="0" max="100" placeholder="Progress (%)" value={editingProject.progress_percent ?? 0} onChange={(e) => setEditingProject((p) => ({ ...p, progress_percent: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]" />
+              <select value={editingProject.status || 'Upcoming'} onChange={(e) => setEditingProject((p) => ({ ...p, status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Upcoming</option>
                 <option>Assigned</option>
                 <option>In Progress</option>
@@ -1831,7 +1831,7 @@ export default function AdminModulePage({ moduleKey }) {
                 <option>Completed</option>
                 <option>Cancelled</option>
               </select>
-              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#FAF8F2]">
+              <select value={editingProject.publication_status || 'Published'} onChange={(e) => setEditingProject((p) => ({ ...p, publication_status: e.target.value }))} className="px-3 py-2 border border-[#E5E7EB] bg-[#F7F7F9]">
                 <option>Draft</option>
                 <option>Published</option>
                 <option>Assigned</option>
@@ -1843,13 +1843,13 @@ export default function AdminModulePage({ moduleKey }) {
                   type="file"
                   accept="image/*"
                   onChange={(e) => setEditingProject((p) => ({ ...p, newImage: e.target.files?.[0] || null }))}
-                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#FAF8F2]"
+                  className="w-full px-3 py-1.5 border border-[#E5E7EB] bg-[#F7F7F9]"
                 />
               </div>
             </div>
             <div className="flex justify-end gap-2 pt-3 border-t border-[#E5E7EB]">
               <button type="button" onClick={() => setEditingProject(null)} className="px-4 py-2 border border-[#E5E7EB]">Cancel</button>
-              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C5A46D] text-[#09251B] font-semibold disabled:opacity-50">
+              <button type="submit" disabled={savingProject} className="px-5 py-2 bg-[#C9A66B] text-[#050522] font-semibold disabled:opacity-50">
                 {savingProject ? 'Saving...' : 'Save Changes'}
               </button>
             </div>

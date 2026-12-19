@@ -46,16 +46,16 @@ export default function AdminDashboard() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="font-nav text-2xl font-bold text-[#12372A]">Business Overview</h1>
+          <h1 className="font-nav text-2xl font-bold text-[#111133]">Business Overview</h1>
           <p className="text-xs text-[#64748B] mt-1">
             Monitor and manage the complete ULTIMA BUILDERS construction network.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <Link to="/admin/projects" className="px-4 py-2 bg-[#12372A] text-[#FAF8F2] text-xs font-semibold">
+          <Link to="/admin/projects" className="px-4 py-2 bg-[#111133] text-[#F7F7F9] text-xs font-semibold">
             Create Project
           </Link>
-          <Link to="/admin/territories" className="px-4 py-2 bg-[#C5A46D] text-[#09251B] text-xs font-semibold">
+          <Link to="/admin/territories" className="px-4 py-2 bg-[#C9A66B] text-[#050522] text-xs font-semibold">
             Assign Territory
           </Link>
         </div>
@@ -66,7 +66,7 @@ export default function AdminDashboard() {
         {cards.map((c) => (
           <div key={c.label} className="p-5 bg-white border border-[#E5E7EB]">
             <p className="text-[11px] uppercase tracking-wider text-[#64748B] font-semibold">{c.label}</p>
-            <p className="font-nav text-2xl font-bold text-[#12372A] mt-2">{c.value}</p>
+            <p className="font-nav text-2xl font-bold text-[#111133] mt-2">{c.value}</p>
           </div>
         ))}
       </div>
@@ -74,7 +74,7 @@ export default function AdminDashboard() {
       {/* Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="p-5 bg-white border border-[#E5E7EB]">
-          <h3 className="font-nav text-sm font-semibold text-[#12372A] mb-4">Network Distribution</h3>
+          <h3 className="font-nav text-sm font-semibold text-[#111133] mb-4">Network Distribution</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={chartData}>
@@ -82,14 +82,14 @@ export default function AdminDashboard() {
                 <XAxis dataKey="name" tick={{ fontSize: 11 }} />
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#12372A" />
+                <Bar dataKey="count" fill="#111133" />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </div>
 
         <div className="p-5 bg-white border border-[#E5E7EB]">
-          <h3 className="font-nav text-sm font-semibold text-[#12372A] mb-4">Commission Overview</h3>
+          <h3 className="font-nav text-sm font-semibold text-[#111133] mb-4">Commission Overview</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart
@@ -102,7 +102,7 @@ export default function AdminDashboard() {
                 <XAxis dataKey="label" tick={{ fontSize: 11 }} />
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
-                <Area type="monotone" dataKey="amount" stroke="#C5A46D" fill="#C5A46D" fillOpacity={0.25} />
+                <Area type="monotone" dataKey="amount" stroke="#C9A66B" fill="#C9A66B" fillOpacity={0.25} />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -112,7 +112,7 @@ export default function AdminDashboard() {
       {/* Recent Activity */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="p-5 bg-white border border-[#E5E7EB]">
-          <h3 className="font-nav text-sm font-semibold text-[#12372A] mb-3">Recent Customer Enquiries</h3>
+          <h3 className="font-nav text-sm font-semibold text-[#111133] mb-3">Recent Customer Enquiries</h3>
           {data?.recentEnquiries?.length ? (
             <ul className="divide-y divide-[#E5E7EB] text-xs">
               {data.recentEnquiries.map((e) => (
@@ -120,7 +120,7 @@ export default function AdminDashboard() {
                   <span>
                     <strong>{e.full_name}</strong> — {e.location}
                   </span>
-                  <span className="text-[#C5A46D] font-semibold">{e.status}</span>
+                  <span className="text-[#C9A66B] font-semibold">{e.status}</span>
                 </li>
               ))}
             </ul>
@@ -130,7 +130,7 @@ export default function AdminDashboard() {
         </div>
 
         <div className="p-5 bg-white border border-[#E5E7EB]">
-          <h3 className="font-nav text-sm font-semibold text-[#12372A] mb-3">Recent Franchise Applications</h3>
+          <h3 className="font-nav text-sm font-semibold text-[#111133] mb-3">Recent Franchise Applications</h3>
           {data?.recentFranchiseApps?.length ? (
             <ul className="divide-y divide-[#E5E7EB] text-xs">
               {data.recentFranchiseApps.map((f) => (
@@ -138,7 +138,7 @@ export default function AdminDashboard() {
                   <span>
                     <strong>{f.full_name}</strong> — {f.city || 'N/A'}
                   </span>
-                  <span className="text-[#12372A] font-semibold">{f.status}</span>
+                  <span className="text-[#111133] font-semibold">{f.status}</span>
                 </li>
               ))}
             </ul>

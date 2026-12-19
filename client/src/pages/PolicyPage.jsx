@@ -313,7 +313,7 @@ const POLICIES = {
 
 function RiskNotice() {
   return (
-    <div className="bg-[#FFF8E7] border-l-4 border-[#C5A46D] px-6 py-5 mb-8">
+    <div className="bg-[#FFF8E7] border-l-4 border-[#C9A66B] px-6 py-5 mb-8">
       <p className="text-sm text-[#252A28]/80 leading-relaxed">
         <span className="font-semibold text-[#252A28]">Important Notice: </span>
         All commitments, warranties, compensations, commissions, and refund terms stated on this
@@ -321,7 +321,7 @@ function RiskNotice() {
         executed between {COMPANY.name} and the customer, franchise partner, or registered builder.
         We strongly recommend reading this policy in full and seeking independent legal advice before
         entering into any agreement. If you have any concerns, please contact us at{' '}
-        <a href={`mailto:${COMPANY.email}`} className="text-[#C5A46D] underline underline-offset-2">
+        <a href={`mailto:${COMPANY.email}`} className="text-[#C9A66B] underline underline-offset-2">
           {COMPANY.email}
         </a>{' '}
         before proceeding.
@@ -344,7 +344,7 @@ export default function PolicyPage({ type }) {
 
       <PageHero label={policy.label} title={policy.title} description={policy.summary} />
 
-      <section className="py-16 bg-[#FAF8F2]">
+      <section className="py-16 bg-[#F7F7F9]">
         <div className="max-w-4xl mx-auto px-6">
           <RiskNotice />
 
@@ -370,7 +370,7 @@ export default function PolicyPage({ type }) {
                 Indian law. For queries, contact{' '}
                 <a
                   href={`mailto:${COMPANY.email}`}
-                  className="text-[#C5A46D] underline underline-offset-2"
+                  className="text-[#C9A66B] underline underline-offset-2"
                 >
                   {COMPANY.email}
                 </a>

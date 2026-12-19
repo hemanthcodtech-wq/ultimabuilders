@@ -26,7 +26,7 @@ export default function FranchiseDashboard() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="font-nav text-2xl font-bold text-[#12372A]">
+          <h1 className="font-nav text-2xl font-bold text-[#111133]">
             Welcome Back, {f.partner_name || 'Partner'}!
           </h1>
           <p className="text-xs text-[#64748B] mt-1">
@@ -35,28 +35,28 @@ export default function FranchiseDashboard() {
         </div>
         <Link
           to="/franchise/customers/add"
-          className="px-4 py-2.5 bg-[#C5A46D] text-[#09251B] text-xs font-semibold uppercase tracking-wider"
+          className="px-4 py-2.5 bg-[#C9A66B] text-[#050522] text-xs font-semibold uppercase tracking-wider"
         >
           Add New Customer
         </Link>
       </div>
 
       {/* Franchise Overview Card */}
-      <div className="p-6 bg-[#12372A] text-[#FAF8F2] border border-[#C5A46D]/40 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="p-6 bg-[#111133] text-[#F7F7F9] border border-[#C9A66B]/40 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Franchise ID</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Franchise ID</p>
           <p className="font-semibold mt-1">{f.franchise_code || 'FR-001'}</p>
         </div>
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Business Name</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Business Name</p>
           <p className="font-semibold mt-1">{f.business_name || '-'}</p>
         </div>
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Allotted Territory</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Allotted Territory</p>
           <p className="font-semibold mt-1">{f.area_name || 'Unassigned'}</p>
         </div>
         <div>
-          <p className="text-[11px] uppercase tracking-wider text-[#C5A46D]">Account Status</p>
+          <p className="text-[11px] uppercase tracking-wider text-[#C9A66B]">Account Status</p>
           <p className="font-semibold mt-1">{f.account_status || 'Active'}</p>
         </div>
       </div>
@@ -75,7 +75,7 @@ export default function FranchiseDashboard() {
         ].map((c) => (
           <div key={c.label} className="p-5 bg-white border border-[#E5E7EB]">
             <p className="text-[11px] uppercase tracking-wider text-[#64748B] font-semibold">{c.label}</p>
-            <p className="font-nav text-2xl font-bold text-[#12372A] mt-2">{c.value}</p>
+            <p className="font-nav text-2xl font-bold text-[#111133] mt-2">{c.value}</p>
           </div>
         ))}
       </div>

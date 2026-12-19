@@ -3,20 +3,20 @@ const DEFAULT_HERO_IMAGE =
 
 export default function PageHero({ label, title, description, image = DEFAULT_HERO_IMAGE }) {
   return (
-    <section className="relative pt-36 pb-20 md:pt-44 md:pb-24 bg-[#09251B] text-[#FAF8F2] border-b border-[#C5A46D]/30 overflow-hidden">
+    <section className="relative pt-36 pb-20 md:pt-44 md:pb-24 bg-[#050522] text-[#F7F7F9] border-b border-[#C9A66B]/30 overflow-hidden">
       <img
         src={image}
         alt={title}
         className="absolute inset-0 w-full h-full object-cover object-center"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#09251B]/85 via-[#09251B]/65 to-[#09251B]/40" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#050522]/85 via-[#050522]/65 to-[#050522]/40" />
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         {label && (
-          <p className="font-nav text-xs uppercase tracking-[0.28em] text-[#C5A46D] mb-4">
+          <p className="font-nav text-xs uppercase tracking-[0.28em] text-[#C9A66B] mb-4">
             {label}
           </p>
         )}
-        <h1 className="section-heading font-editorial font-medium text-[#FAF8F2] max-w-4xl">
+        <h1 className="section-heading font-editorial font-medium text-[#F7F7F9] max-w-4xl">
           {title}
         </h1>
         {description && (

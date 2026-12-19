@@ -43,10 +43,10 @@ export default function PortalLayout({ panelName, navItems, user }) {
   };
 
   return (
-    <div className="min-h-screen flex bg-[#FAF8F2] text-[#252A28] font-ui">
+    <div className="min-h-screen flex bg-[#F7F7F9] text-[#252A28] font-ui">
       {/* Desktop Sidebar */}
       <aside
-        className={`hidden lg:flex flex-col bg-[#12372A] text-[#FAF8F2] border-r border-[#C5A46D]/20 transition-all duration-300 ${
+        className={`hidden lg:flex flex-col bg-[#111133] text-[#F7F7F9] border-r border-[#C9A66B]/20 transition-all duration-300 ${
           collapsed ? 'w-20' : 'w-64'
         }`}
       >
@@ -54,7 +54,7 @@ export default function PortalLayout({ panelName, navItems, user }) {
           {!collapsed && (
             <Link to="/" className="flex items-center gap-2.5">
               <img src={logo} alt="ULTIMA" className="h-8 w-auto" />
-              <span className="font-nav text-[11px] uppercase tracking-[0.2em] text-[#C5A46D]">
+              <span className="font-nav text-[11px] uppercase tracking-[0.2em] text-[#C9A66B]">
                 {panelName}
               </span>
             </Link>
@@ -80,7 +80,7 @@ export default function PortalLayout({ panelName, navItems, user }) {
                 title={collapsed ? item.label : undefined}
                 className={`flex items-center gap-3 px-3 py-2.5 rounded text-xs font-nav transition-colors ${
                   active
-                    ? 'bg-[#09251B] text-[#C5A46D] border-l-2 border-[#C5A46D]'
+                    ? 'bg-[#050522] text-[#C9A66B] border-l-2 border-[#C9A66B]'
                     : 'text-[#E8E0D2]/85 hover:bg-white/5 hover:text-white'
                 }`}
               >
@@ -97,7 +97,7 @@ export default function PortalLayout({ panelName, navItems, user }) {
             onClick={() => setLogoutModal(true)}
             className="w-full flex items-center gap-3 px-3 py-2.5 rounded text-xs font-nav text-[#E8E0D2] hover:bg-white/10"
           >
-            <LogOut className="w-4 h-4 text-[#C5A46D] shrink-0" />
+            <LogOut className="w-4 h-4 text-[#C9A66B] shrink-0" />
             {!collapsed && <span>Logout</span>}
           </button>
         </div>
@@ -106,9 +106,9 @@ export default function PortalLayout({ panelName, navItems, user }) {
       {/* Mobile Sidebar Drawer */}
       {mobileOpen && (
         <div className="fixed inset-0 z-50 lg:hidden flex">
-          <div className="w-64 bg-[#12372A] text-[#FAF8F2] flex flex-col h-full">
+          <div className="w-64 bg-[#111133] text-[#F7F7F9] flex flex-col h-full">
             <div className="h-16 px-4 flex items-center justify-between border-b border-white/10">
-              <span className="font-nav text-xs uppercase tracking-widest text-[#C5A46D]">{panelName}</span>
+              <span className="font-nav text-xs uppercase tracking-widest text-[#C9A66B]">{panelName}</span>
               <button type="button" onClick={() => setMobileOpen(false)}>
                 <X className="w-5 h-5" />
               </button>
@@ -141,12 +141,12 @@ export default function PortalLayout({ panelName, navItems, user }) {
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
-              className="lg:hidden p-2 text-[#12372A]"
+              className="lg:hidden p-2 text-[#111133]"
               aria-label="Open menu"
             >
               <Menu className="w-5 h-5" />
             </button>
-            <div className="hidden sm:flex items-center gap-2 bg-[#FAF8F2] border border-[#E5E7EB] px-3 py-1.5 rounded text-xs text-[#64748B] w-64">
+            <div className="hidden sm:flex items-center gap-2 bg-[#F7F7F9] border border-[#E5E7EB] px-3 py-1.5 rounded text-xs text-[#64748B] w-64">
               <Search className="w-3.5 h-3.5" />
               <input
                 type="text"
@@ -162,21 +162,21 @@ export default function PortalLayout({ panelName, navItems, user }) {
             </span>
             <Link
               to={notifPath}
-              className="p-2 hover:bg-[#FAF8F2] rounded relative"
+              className="p-2 hover:bg-[#F7F7F9] rounded relative"
             >
-              <Bell className="w-4 h-4 text-[#12372A]" />
+              <Bell className="w-4 h-4 text-[#111133]" />
               {unreadCount > 0 && (
-                <span className="absolute -top-0.5 -right-0.5 min-w-[16px] h-4 px-1 rounded-full bg-[#C5A46D] text-[#09251B] text-[10px] font-bold flex items-center justify-center">
+                <span className="absolute -top-0.5 -right-0.5 min-w-[16px] h-4 px-1 rounded-full bg-[#C9A66B] text-[#050522] text-[10px] font-bold flex items-center justify-center">
                   {unreadCount > 9 ? '9+' : unreadCount}
                 </span>
               )}
             </Link>
             <div className="flex items-center gap-2 pl-3 border-l border-[#E5E7EB]">
-              <div className="w-8 h-8 rounded-full bg-[#12372A] text-[#C5A46D] flex items-center justify-center font-semibold text-xs">
+              <div className="w-8 h-8 rounded-full bg-[#111133] text-[#C9A66B] flex items-center justify-center font-semibold text-xs">
                 {user?.name?.charAt(0) || 'U'}
               </div>
               <div className="hidden sm:block">
-                <p className="font-semibold text-[#12372A] leading-none">{user?.name}</p>
+                <p className="font-semibold text-[#111133] leading-none">{user?.name}</p>
                 <p className="text-[10px] text-[#64748B] uppercase mt-0.5">{user?.role}</p>
               </div>
             </div>
@@ -185,14 +185,14 @@ export default function PortalLayout({ panelName, navItems, user }) {
 
         <main className="flex-1 p-4 md:p-6 lg:p-8 overflow-x-hidden">
           {unreadCount > 0 && latestNotification && !location.pathname.endsWith('/notifications') && (
-            <div className="mb-5 px-4 py-2.5 bg-[#12372A] text-[#FAF8F2] border-l-4 border-[#C5A46D] flex items-center justify-between gap-3 text-xs">
+            <div className="mb-5 px-4 py-2.5 bg-[#111133] text-[#F7F7F9] border-l-4 border-[#C9A66B] flex items-center justify-between gap-3 text-xs">
               <div className="flex items-center gap-2 min-w-0">
-                <Bell className="w-3.5 h-3.5 text-[#C5A46D] shrink-0" />
+                <Bell className="w-3.5 h-3.5 text-[#C9A66B] shrink-0" />
                 <span className="truncate">
-                  <strong className="text-[#C5A46D]">{latestNotification.title}:</strong> {latestNotification.message}
+                  <strong className="text-[#C9A66B]">{latestNotification.title}:</strong> {latestNotification.message}
                 </span>
               </div>
-              <Link to={notifPath} className="text-[#C5A46D] font-semibold underline shrink-0">
+              <Link to={notifPath} className="text-[#C9A66B] font-semibold underline shrink-0">
                 View ({unreadCount})
               </Link>
             </div>
@@ -207,7 +207,7 @@ export default function PortalLayout({ panelName, navItems, user }) {
       {logoutModal && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
           <div className="bg-white border border-[#E5E7EB] max-w-sm w-full p-6 space-y-4 shadow-xl">
-            <h3 className="font-nav text-lg font-semibold text-[#12372A]">
+            <h3 className="font-nav text-lg font-semibold text-[#111133]">
               Are you sure you want to log out?
             </h3>
             <p className="text-xs text-[#64748B] leading-relaxed">
@@ -224,7 +224,7 @@ export default function PortalLayout({ panelName, navItems, user }) {
               <button
                 type="button"
                 onClick={handleLogout}
-                className="px-4 py-2 bg-[#12372A] text-[#FAF8F2] text-xs font-semibold"
+                className="px-4 py-2 bg-[#111133] text-[#F7F7F9] text-xs font-semibold"
               >
                 Logout
               </button>

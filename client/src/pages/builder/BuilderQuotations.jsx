@@ -30,7 +30,7 @@ export default function BuilderQuotations() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">My Quotations</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">My Quotations</h1>
         <p className="text-xs text-[#64748B] mt-1">Track your submitted construction quotations and review statuses.</p>
       </div>
       {loading ? <TableSkeleton /> : <DataTable title="My Quotations" columns={columns} data={rows} />}

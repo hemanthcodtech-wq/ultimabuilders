@@ -28,7 +28,7 @@ export default function BuilderMaterials() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="font-nav text-2xl font-bold text-[#12372A]">Approved Materials</h1>
+        <h1 className="font-nav text-2xl font-bold text-[#111133]">Approved Materials</h1>
         <p className="text-xs text-[#64748B] mt-1">
           Company-approved construction materials, brands, and specifications prescribed by ULTIMA BUILDERS.
         </p>

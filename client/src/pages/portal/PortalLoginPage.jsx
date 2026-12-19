@@ -47,23 +47,23 @@ export default function PortalLoginPage({ role }) {
         <title>{isAdmin ? 'Admin Login' : isBuilder ? 'Builder Partner Login' : 'Franchise Partner Login'} | ULTIMA BUILDERS</title>
       </Helmet>
 
-      <div className="min-h-screen bg-[#09251B] flex items-center justify-center p-6 font-ui">
-        <div className="w-full max-w-md bg-[#FAF8F2] border border-[#C5A46D]/40 p-8 shadow-2xl space-y-6">
+      <div className="min-h-screen bg-[#050522] flex items-center justify-center p-6 font-ui">
+        <div className="w-full max-w-md bg-[#F7F7F9] border border-[#C9A66B]/40 p-8 shadow-2xl space-y-6">
           <div className="text-center space-y-3">
-            <div className="inline-flex p-3 bg-[#09251B] border border-[#C5A46D]/40">
+            <div className="inline-flex p-3 bg-[#050522] border border-[#C9A66B]/40">
               <img src={logo} alt="ULTIMA BUILDERS" className="h-12 w-auto" />
             </div>
-            <p className="font-nav text-[11px] uppercase tracking-[0.25em] text-[#C5A46D]">
+            <p className="font-nav text-[11px] uppercase tracking-[0.25em] text-[#C9A66B]">
               {isAdmin ? 'Admin Control Center' : isBuilder ? 'Builder Partner Portal' : 'Franchise Partner Portal'}
             </p>
-            <h1 className="font-editorial text-3xl text-[#12372A]">
+            <h1 className="font-editorial text-3xl text-[#111133]">
               {isAdmin ? 'Administrator Sign In' : isBuilder ? 'Builder Sign In' : 'Partner Sign In'}
             </h1>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                 Email Address
               </label>
               <input
@@ -72,12 +72,12 @@ export default function PortalLoginPage({ role }) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder={isAdmin ? 'admin@ultimabuilders.com' : 'franchise@ultimabuilders.com'}
-                className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-white text-sm focus:outline-none focus:border-[#C5A46D]"
+                className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-white text-sm focus:outline-none focus:border-[#C9A66B]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#12372A] mb-1.5">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#111133] mb-1.5">
                 Password
               </label>
               <div className="relative">
@@ -87,7 +87,7 @@ export default function PortalLoginPage({ role }) {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-white text-sm focus:outline-none focus:border-[#C5A46D] pr-10"
+                  className="w-full px-3.5 py-2.5 border border-[#DDD8CE] bg-white text-sm focus:outline-none focus:border-[#C9A66B] pr-10"
                 />
                 <button
                   type="button"
@@ -107,9 +107,9 @@ export default function PortalLoginPage({ role }) {
             <button
               type="submit"
               disabled={loading}
-              className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#12372A] text-[#FAF8F2] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#09251B] disabled:opacity-60"
+              className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#111133] text-[#F7F7F9] font-nav text-xs font-semibold uppercase tracking-wider hover:bg-[#050522] disabled:opacity-60"
             >
-              <Lock className="w-3.5 h-3.5 text-[#C5A46D]" />
+              <Lock className="w-3.5 h-3.5 text-[#C9A66B]" />
               <span>{loading ? 'Authenticating...' : 'Sign In'}</span>
             </button>
 
@@ -117,7 +117,7 @@ export default function PortalLoginPage({ role }) {
               <button
                 type="button"
                 onClick={() => setForgotOpen(true)}
-                className="text-xs text-[#12372A] hover:text-[#C5A46D] underline"
+                className="text-xs text-[#111133] hover:text-[#C9A66B] underline"
               >
                 Forgot Password?
               </button>
@@ -126,7 +126,7 @@ export default function PortalLoginPage({ role }) {
 
           {forgotOpen && (
             <div className="pt-4 border-t border-[#DDD8CE] space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#12372A]">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#111133]">
                 Reset Password {forgotStep === 1 ? '(Step 1: Verify & Send OTP)' : '(Step 2: Enter OTP & New Password)'}
               </p>
 
@@ -173,7 +173,7 @@ export default function PortalLoginPage({ role }) {
                 </>
               )}
 
-              {resetMsg && <p className="text-xs text-[#12372A]">{resetMsg}</p>}
+              {resetMsg && <p className="text-xs text-[#111133]">{resetMsg}</p>}
               <div className="flex gap-2">
                 {forgotStep === 1 ? (
                   <button
@@ -192,7 +192,7 @@ export default function PortalLoginPage({ role }) {
                         setResetLoading(false);
                       }
                     }}
-                    className="px-4 py-2 bg-[#C5A46D] text-[#09251B] text-xs font-semibold disabled:opacity-50"
+                    className="px-4 py-2 bg-[#C9A66B] text-[#050522] text-xs font-semibold disabled:opacity-50"
                   >
                     {resetLoading ? 'Sending OTP...' : 'Send OTP'}
                   </button>
@@ -218,7 +218,7 @@ export default function PortalLoginPage({ role }) {
                         setResetLoading(false);
                       }
                     }}
-                    className="px-4 py-2 bg-[#C5A46D] text-[#09251B] text-xs font-semibold disabled:opacity-50"
+                    className="px-4 py-2 bg-[#C9A66B] text-[#050522] text-xs font-semibold disabled:opacity-50"
                   >
                     {resetLoading ? 'Updating...' : 'Update Password'}
                   </button>
